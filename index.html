@@ -6,7 +6,6 @@
   <title>SLASTI — Студия бережной депиляции и маникюра · VALO, СПб</title>
   <meta name="description" content="Студия бережной депиляции, лазерной эпиляции Magic и маникюра SLASTI в апарт-комплексе VALO у м. Бухарестская. Рейтинг 5.0, опыт 7+ лет, акция -50% на первый лазер." />
 
-  <!-- Чистые современные кириллические шрифты -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -16,7 +15,6 @@
       --bg: #FAF9FC;
       --surface: #FFFFFF;
       --surface-soft: #F3EEF9;
-      --surface-soft-2: #EAE1F5;
       --surface-blush: #FBF1F5;
       --accent: #6D4C9E;
       --accent-dark: #543780;
@@ -27,15 +25,15 @@
       --ink-muted: #8A7E9B;
       --line: rgba(109, 76, 158, 0.12);
       --line-strong: rgba(109, 76, 158, 0.24);
-      --shadow-sm: 0 6px 22px rgba(45, 29, 72, 0.05);
-      --shadow-md: 0 16px 42px rgba(45, 29, 72, 0.08);
-      --r-xl: 28px;
-      --r-lg: 20px;
+      --shadow-sm: 0 6px 20px rgba(45, 29, 72, 0.05);
+      --shadow-md: 0 16px 40px rgba(45, 29, 72, 0.08);
+      --r-xl: 26px;
+      --r-lg: 18px;
       --r-md: 14px;
       --r-pill: 999px;
       --font-head: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
-      --ease: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      --ease: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     * {
@@ -53,11 +51,11 @@
       font-family: var(--font-body);
       background-color: var(--bg);
       background-image:
-        radial-gradient(620px 380px at 95% 0%, rgba(227, 208, 250, 0.45), transparent 70%),
-        radial-gradient(480px 360px at 0% 24%, rgba(248, 220, 232, 0.42), transparent 70%);
+        radial-gradient(580px 360px at 96% 0%, rgba(227, 208, 250, 0.45), transparent 70%),
+        radial-gradient(460px 340px at 0% 22%, rgba(248, 220, 232, 0.4), transparent 70%);
       background-repeat: no-repeat;
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       overflow-x: clip;
     }
@@ -92,7 +90,6 @@
       padding: 0 24px;
     }
 
-    /* Типографика */
     h1, h2, h3, .font-head {
       font-family: var(--font-head);
       letter-spacing: -0.025em;
@@ -100,7 +97,7 @@
     }
 
     .section {
-      padding: 82px 0;
+      padding: 80px 0;
     }
 
     .section-top {
@@ -109,22 +106,22 @@
       align-items: flex-end;
       gap: 20px;
       flex-wrap: wrap;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
     }
 
     .pill-label {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
+      gap: 7px;
+      padding: 5px 13px;
       border-radius: var(--r-pill);
       background: var(--surface-soft);
       color: var(--accent);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       letter-spacing: 0.03em;
       text-transform: uppercase;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .pill-label::before {
@@ -136,9 +133,9 @@
     }
 
     h2 {
-      font-size: clamp(26px, 3.3vw, 40px);
+      font-size: clamp(24px, 3.2vw, 38px);
       font-weight: 700;
-      line-height: 1.15;
+      line-height: 1.16;
       color: var(--ink);
     }
 
@@ -147,10 +144,18 @@
     }
 
     .section-desc {
-      max-width: 440px;
-      font-size: 15px;
+      max-width: 430px;
+      font-size: 14.5px;
       color: var(--ink-secondary);
-      line-height: 1.6;
+      line-height: 1.55;
+    }
+
+    .swipe-hint {
+      display: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-mid);
+      white-space: nowrap;
     }
 
     /* Кнопки */
@@ -177,7 +182,6 @@
     .btn-primary:hover {
       background: var(--accent-dark);
       transform: translateY(-2px);
-      box-shadow: 0 14px 28px rgba(109, 76, 158, 0.32);
     }
 
     .btn-outline {
@@ -190,7 +194,6 @@
       border-color: var(--accent);
       color: var(--accent);
       background: var(--surface-soft);
-      transform: translateY(-1px);
     }
 
     .btn-soft {
@@ -205,7 +208,7 @@
 
     .btn-sm {
       min-height: 40px;
-      padding: 9px 18px;
+      padding: 9px 17px;
       font-size: 13.5px;
     }
 
@@ -214,18 +217,18 @@
       position: sticky;
       top: 0;
       z-index: 120;
-      background: rgba(250, 249, 252, 0.9);
+      background: rgba(250, 249, 252, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
 
     .header-row {
-      height: 74px;
+      height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand {
@@ -236,7 +239,7 @@
     }
 
     .brand img {
-      height: 46px;
+      height: 44px;
       width: auto;
       mix-blend-mode: multiply;
       flex-shrink: 0;
@@ -246,7 +249,7 @@
       padding-left: 12px;
       border-left: 1px solid var(--line-strong);
       font-size: 12px;
-      line-height: 1.35;
+      line-height: 1.3;
       color: var(--ink-muted);
     }
 
@@ -277,7 +280,7 @@
     .header-right {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       flex-shrink: 0;
     }
 
@@ -285,18 +288,13 @@
       font-size: 14px;
       font-weight: 600;
       color: var(--ink);
-      transition: color 0.2s;
-    }
-
-    .phone-link:hover {
-      color: var(--accent);
     }
 
     .burger {
       display: none;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
       background: var(--surface-soft);
       color: var(--accent);
       align-items: center;
@@ -306,13 +304,13 @@
     .mobile-drawer {
       display: none;
       position: fixed;
-      inset: 64px 0 0 0;
+      inset: 58px 0 0 0;
       z-index: 119;
       background: rgba(250, 249, 252, 0.98);
       backdrop-filter: blur(16px);
-      padding: 24px;
+      padding: 20px 18px 32px;
       flex-direction: column;
-      gap: 10px;
+      gap: 4px;
       overflow-y: auto;
     }
 
@@ -322,15 +320,15 @@
 
     .mobile-drawer a.m-item {
       font-family: var(--font-head);
-      font-size: 19px;
+      font-size: 17px;
       font-weight: 600;
-      padding: 14px 0;
+      padding: 14px 4px;
       border-bottom: 1px solid var(--line);
     }
 
     /* ================= HERO ================= */
     .hero {
-      padding: 36px 0 60px;
+      padding: 36px 0 58px;
     }
 
     .hero-wrap {
@@ -343,25 +341,25 @@
     .metro-chip {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 7px 14px 7px 8px;
+      gap: 9px;
+      padding: 6px 14px 6px 7px;
       border-radius: var(--r-pill);
       background: var(--surface);
       border: 1px solid var(--line);
       box-shadow: var(--shadow-sm);
       font-size: 13px;
       color: var(--ink-secondary);
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .metro-m {
-      width: 22px;
-      height: 22px;
+      width: 21px;
+      height: 21px;
       border-radius: 50%;
       background: #7A3E9D;
       color: #FFFFFF;
       font-family: var(--font-head);
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
@@ -370,10 +368,10 @@
     }
 
     .hero h1 {
-      font-size: clamp(30px, 4.3vw, 52px);
+      font-size: clamp(26px, 4.2vw, 50px);
       font-weight: 700;
-      line-height: 1.12;
-      margin-bottom: 18px;
+      line-height: 1.13;
+      margin-bottom: 16px;
       color: var(--ink);
     }
 
@@ -382,18 +380,18 @@
     }
 
     .hero-lead {
-      font-size: 16px;
+      font-size: 15.5px;
       color: var(--ink-secondary);
-      max-width: 530px;
-      line-height: 1.65;
-      margin-bottom: 26px;
+      max-width: 520px;
+      line-height: 1.6;
+      margin-bottom: 24px;
     }
 
     .hero-btns {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
     .hero-metrics {
@@ -406,30 +404,30 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 15px 16px;
+      padding: 14px 16px;
       box-shadow: var(--shadow-sm);
     }
 
     .metric-card strong {
       display: block;
       font-family: var(--font-head);
-      font-size: 23px;
+      font-size: 22px;
       font-weight: 700;
       color: var(--accent);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .metric-card span {
       display: block;
       font-size: 12.5px;
       color: var(--ink-secondary);
-      line-height: 1.35;
+      line-height: 1.3;
     }
 
     .hero-bento {
       display: grid;
       grid-template-columns: 1.35fr 0.85fr;
-      grid-template-rows: 215px 215px;
+      grid-template-rows: 210px 210px;
       gap: 14px;
     }
 
@@ -452,10 +450,10 @@
 
     .bento-badge-rating {
       position: absolute;
-      top: 14px;
-      left: 14px;
+      top: 12px;
+      left: 12px;
       background: rgba(255, 255, 255, 0.94);
-      padding: 7px 12px;
+      padding: 6px 12px;
       border-radius: var(--r-pill);
       font-size: 12px;
       font-weight: 600;
@@ -490,7 +488,6 @@
       font-size: 11px;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
     }
 
     .bento-promo-tile strong {
@@ -521,12 +518,12 @@
       object-fit: cover;
     }
 
-    /* ================= ПОЛОСА ДОВЕРИЯ ================= */
+    /* ================= ПОЛОСА ДОВЕРИЯ (ДЕСКТОП) ================= */
     .strip {
       background: var(--surface);
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      padding: 18px 0;
+      padding: 16px 0;
     }
 
     .strip-grid {
@@ -538,22 +535,22 @@
     .strip-item {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       font-size: 13.5px;
       font-weight: 500;
       color: var(--ink-secondary);
     }
 
     .strip-dot {
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border-radius: 10px;
       background: var(--surface-soft);
       color: var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 15px;
+      font-size: 14px;
       flex-shrink: 0;
     }
 
@@ -603,18 +600,13 @@
       height: 100%;
       object-fit: cover;
       opacity: 0.48;
-      transition: transform 0.6s ease;
-    }
-
-    .offer-card.dark-photo:hover img {
-      transform: scale(1.04);
     }
 
     .offer-card.dark-photo::after {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(31, 20, 48, 0.36) 0%, rgba(31, 20, 48, 0.88) 100%);
+      background: linear-gradient(180deg, rgba(31, 20, 48, 0.34) 0%, rgba(31, 20, 48, 0.88) 100%);
     }
 
     .offer-card.dark-photo > * {
@@ -625,19 +617,19 @@
     .offer-tag {
       display: inline-block;
       align-self: flex-start;
-      padding: 5px 12px;
+      padding: 4px 11px;
       border-radius: var(--r-pill);
       background: var(--surface-soft);
       color: var(--accent);
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.03em;
       text-transform: uppercase;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .offer-card.dark-photo .offer-tag {
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.2);
       color: #FFFFFF;
     }
 
@@ -647,16 +639,16 @@
     }
 
     .offer-card h3 {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       line-height: 1.25;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .offer-card p {
-      font-size: 14.5px;
+      font-size: 14px;
       color: var(--ink-secondary);
-      line-height: 1.55;
+      line-height: 1.5;
     }
 
     .offer-card.dark-photo p {
@@ -667,8 +659,8 @@
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 14px;
-      padding-top: 16px;
+      gap: 12px;
+      padding-top: 14px;
       border-top: 1px solid var(--line);
     }
 
@@ -678,7 +670,7 @@
 
     .offer-price {
       font-family: var(--font-head);
-      font-size: 25px;
+      font-size: 24px;
       font-weight: 700;
       color: var(--accent);
       line-height: 1.1;
@@ -690,7 +682,7 @@
 
     .offer-old {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-muted);
       margin-top: 3px;
     }
@@ -699,7 +691,7 @@
       color: rgba(255, 255, 255, 0.75);
     }
 
-    /* ================= УСЛУГИ И КОМПАКТНЫЙ ПРАЙС ================= */
+    /* ================= КОМПАКТНЫЙ ПРАЙС ================= */
     .price-section {
       background: var(--surface);
       border-top: 1px solid var(--line);
@@ -712,7 +704,7 @@
       justify-content: space-between;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .tabs-scroll {
@@ -720,7 +712,6 @@
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
-      padding-bottom: 2px;
     }
 
     .tabs-scroll::-webkit-scrollbar {
@@ -734,8 +725,8 @@
     }
 
     .tab-btn {
-      min-height: 42px;
-      padding: 10px 18px;
+      min-height: 40px;
+      padding: 9px 16px;
       border-radius: var(--r-pill);
       background: var(--bg);
       border: 1px solid var(--line);
@@ -743,7 +734,7 @@
       font-size: 13.5px;
       font-weight: 600;
       white-space: nowrap;
-      transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
     }
 
     .tab-btn:hover {
@@ -755,19 +746,19 @@
       background: var(--accent);
       border-color: var(--accent);
       color: #FFFFFF;
-      box-shadow: 0 8px 18px rgba(109, 76, 158, 0.22);
+      box-shadow: 0 6px 16px rgba(109, 76, 158, 0.22);
     }
 
     .search-box {
       position: relative;
-      min-width: 240px;
-      flex: 0 1 300px;
+      min-width: 230px;
+      flex: 0 1 290px;
     }
 
     .search-box input {
       width: 100%;
-      min-height: 42px;
-      padding: 10px 36px 10px 38px;
+      min-height: 40px;
+      padding: 9px 34px 9px 36px;
       border-radius: var(--r-pill);
       border: 1px solid var(--line-strong);
       background: var(--bg);
@@ -775,7 +766,6 @@
       font-size: 13.5px;
       color: var(--ink);
       outline: none;
-      transition: border-color 0.2s, background-color 0.2s;
     }
 
     .search-box input:focus {
@@ -785,7 +775,7 @@
 
     .search-icon {
       position: absolute;
-      left: 14px;
+      left: 13px;
       top: 50%;
       transform: translateY(-50%);
       color: var(--ink-muted);
@@ -794,7 +784,7 @@
 
     .search-clear {
       position: absolute;
-      right: 8px;
+      right: 6px;
       top: 50%;
       transform: translateY(-50%);
       width: 28px;
@@ -811,21 +801,12 @@
       display: flex;
     }
 
-    .search-clear:hover {
-      background: var(--surface-soft);
-      color: var(--accent);
-    }
-
     .price-group-title {
       font-family: var(--font-head);
-      font-size: 15.5px;
+      font-size: 14.5px;
       font-weight: 700;
       color: var(--accent);
-      margin: 22px 0 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      margin: 20px 0 10px;
     }
 
     .price-group-title:first-child {
@@ -843,17 +824,16 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 14px 16px;
+      padding: 13px 15px;
       border-radius: var(--r-md);
       background: var(--bg);
       border: 1px solid transparent;
-      transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+      transition: background-color 0.2s, border-color 0.2s;
     }
 
     .price-item:hover {
       background: #FFFFFF;
       border-color: var(--line-strong);
-      box-shadow: var(--shadow-sm);
     }
 
     .price-item.selected {
@@ -866,18 +846,18 @@
     }
 
     .price-item h4 {
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 600;
       color: var(--ink);
       margin-bottom: 2px;
-      line-height: 1.35;
+      line-height: 1.3;
     }
 
     .price-item small {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-muted);
-      line-height: 1.35;
+      line-height: 1.3;
     }
 
     .price-right {
@@ -894,25 +874,25 @@
     .price-num strong {
       display: block;
       font-family: var(--font-head);
-      font-size: 15.5px;
+      font-size: 15px;
       font-weight: 700;
       color: var(--accent);
       white-space: nowrap;
     }
 
     .price-num s {
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--ink-muted);
     }
 
     .plus-btn {
-      width: 38px;
-      height: 38px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       background: #FFFFFF;
       border: 1px solid var(--line-strong);
       color: var(--accent);
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       display: flex;
       align-items: center;
@@ -927,29 +907,28 @@
       color: #FFFFFF;
     }
 
-    /* Кнопка «Развернуть / Свернуть прайс» */
     .expand-wrap {
-      margin-top: 18px;
+      margin-top: 16px;
       display: flex;
       justify-content: center;
     }
 
     .expand-btn {
       width: 100%;
-      max-width: 420px;
-      min-height: 46px;
-      padding: 11px 22px;
+      max-width: 400px;
+      min-height: 44px;
+      padding: 10px 20px;
       border-radius: var(--r-pill);
       background: var(--surface-soft);
       border: 1px dashed var(--accent-mid);
       color: var(--accent);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+      gap: 6px;
+      transition: background-color 0.2s, color 0.2s;
     }
 
     .expand-btn:hover {
@@ -960,40 +939,40 @@
     }
 
     .price-bottom-cta {
-      margin-top: 26px;
-      padding-top: 20px;
+      margin-top: 22px;
+      padding-top: 18px;
       border-top: 1px solid var(--line);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
     .price-bottom-cta p {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--ink-secondary);
     }
 
-    /* Плавающий калькулятор визита */
+    /* Плавающий калькулятор */
     .calc-bar {
       position: fixed;
-      bottom: calc(16px + env(safe-area-inset-bottom));
+      bottom: calc(14px + env(safe-area-inset-bottom));
       left: 50%;
       transform: translateX(-50%) translateY(180%);
       z-index: 115;
-      width: calc(100% - 28px);
-      max-width: 720px;
+      width: calc(100% - 24px);
+      max-width: 680px;
       background: rgba(30, 23, 41, 0.96);
       color: #FFFFFF;
       border-radius: var(--r-pill);
-      padding: 10px 12px 10px 22px;
-      box-shadow: 0 18px 44px rgba(30, 23, 41, 0.34);
+      padding: 8px 10px 8px 18px;
+      box-shadow: 0 16px 40px rgba(30, 23, 41, 0.34);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      gap: 10px;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .calc-bar.visible {
@@ -1001,38 +980,40 @@
     }
 
     .calc-text {
-      font-size: 13.5px;
-      line-height: 1.35;
+      font-size: 13px;
+      line-height: 1.3;
     }
 
     .calc-text strong {
       font-family: var(--font-head);
       color: #F6C8DA;
-      font-size: 15px;
+      font-size: 14.5px;
     }
 
     .calc-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-shrink: 0;
     }
 
     .calc-reset {
-      color: rgba(255, 255, 255, 0.72);
-      font-size: 13px;
-      padding: 8px 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .calc-reset:hover {
-      color: #FFFFFF;
-    }
-
-    /* ================= КОМАНДА И О СТУДИИ ================= */
+    /* ================= О СТУДИИ ================= */
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 38px;
+      gap: 36px;
       align-items: center;
     }
 
@@ -1052,7 +1033,7 @@
     }
 
     .team-bar {
-      padding: 18px 22px;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1061,52 +1042,52 @@
 
     .team-bar strong {
       display: block;
-      font-size: 15.5px;
+      font-size: 15px;
       margin-bottom: 2px;
     }
 
     .team-bar span {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--ink-muted);
     }
 
     .year-badge {
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: var(--r-pill);
       background: var(--surface-soft);
       color: var(--accent);
       font-family: var(--font-head);
       font-weight: 700;
-      font-size: 12.5px;
+      font-size: 12px;
       white-space: nowrap;
     }
 
     .values-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      margin-top: 22px;
+      gap: 12px;
+      margin-top: 20px;
     }
 
     .value-box {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 18px 20px;
+      padding: 16px 18px;
       box-shadow: var(--shadow-sm);
     }
 
     .value-box h3 {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 700;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       color: var(--ink);
     }
 
     .value-box p {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--ink-secondary);
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
     /* ================= АТМОСФЕРА ================= */
@@ -1130,7 +1111,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.55s ease;
+      transition: transform 0.5s ease;
     }
 
     .photo-tile:hover img {
@@ -1140,39 +1121,38 @@
     .photo-cap {
       position: absolute;
       inset: auto 0 0 0;
-      padding: 36px 15px 14px;
+      padding: 34px 14px 13px;
       background: linear-gradient(180deg, transparent 0%, rgba(25, 17, 37, 0.84) 100%);
       color: #FFFFFF;
     }
 
     .photo-cap strong {
       display: block;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
-      margin-bottom: 2px;
     }
 
     .photo-cap span {
-      font-size: 12px;
+      font-size: 11.5px;
       color: rgba(255, 255, 255, 0.84);
     }
 
     .extras-row {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-      margin-top: 22px;
+      gap: 16px;
+      margin-top: 20px;
     }
 
     .extra-tile {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 24px 26px;
+      padding: 22px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
+      gap: 16px;
       box-shadow: var(--shadow-sm);
     }
 
@@ -1181,15 +1161,15 @@
     }
 
     .extra-tile h3 {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 700;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .extra-tile p {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--ink-secondary);
-      max-width: 370px;
+      max-width: 360px;
     }
 
     /* ================= ОТЗЫВЫ ================= */
@@ -1202,56 +1182,56 @@
     .ratings-bar {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      margin-bottom: 22px;
+      gap: 14px;
+      margin-bottom: 20px;
     }
 
     .rating-card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 18px 22px;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .rating-val {
       font-family: var(--font-head);
-      font-size: 32px;
+      font-size: 30px;
       font-weight: 700;
       color: var(--accent);
     }
 
     .stars {
       color: #E8A317;
-      font-size: 13px;
-      letter-spacing: 2px;
-      margin-bottom: 4px;
+      font-size: 12.5px;
+      letter-spacing: 1.5px;
+      margin-bottom: 3px;
     }
 
     .rating-card strong {
       display: block;
-      font-size: 14.5px;
+      font-size: 14px;
     }
 
     .rating-card span {
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-muted);
     }
 
     .reviews-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      gap: 16px;
     }
 
     .review-box {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 22px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -1260,18 +1240,18 @@
     }
 
     .review-box p {
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink);
-      line-height: 1.62;
+      line-height: 1.6;
     }
 
     .review-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-top: 12px;
+      padding-top: 10px;
       border-top: 1px solid var(--line);
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-muted);
     }
 
@@ -1279,23 +1259,22 @@
       color: var(--ink);
     }
 
-    /* ================= КОМПАКТНЫЙ FAQ (АККУРАТНОЕ ДОПОЛНЕНИЕ) ================= */
+    /* ================= FAQ ================= */
     .faq-section {
-      padding: 72px 0 24px;
+      padding: 64px 0 18px;
     }
 
     .faq-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 10px;
     }
 
     .faq-item {
       background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: var(--r-lg);
+      border-radius: var(--r-md);
       overflow: hidden;
-      transition: border-color 0.2s, box-shadow 0.2s;
     }
 
     .faq-item.open {
@@ -1306,26 +1285,26 @@
     .faq-q {
       width: 100%;
       text-align: left;
-      padding: 18px 20px;
+      padding: 15px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      font-size: 14.5px;
+      gap: 12px;
+      font-size: 14px;
       font-weight: 600;
       color: var(--ink);
     }
 
     .faq-plus {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       background: var(--surface-soft);
       color: var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 17px;
+      font-size: 16px;
       flex-shrink: 0;
       transition: transform 0.25s ease, background-color 0.2s, color 0.2s;
     }
@@ -1338,17 +1317,17 @@
 
     .faq-a {
       display: none;
-      padding: 0 20px 18px;
-      font-size: 13.5px;
+      padding: 0 18px 16px;
+      font-size: 13px;
       color: var(--ink-secondary);
-      line-height: 1.6;
+      line-height: 1.55;
     }
 
     .faq-item.open .faq-a {
       display: block;
     }
 
-    /* ================= НОВАЯ ЛОКАЦИЯ + АВТОРСКАЯ ВЕКТОРНАЯ КАРТА ================= */
+    /* ================= ЛОКАЦИЯ + АВТОРСКАЯ КАРТА ================= */
     .location-card {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -1360,25 +1339,25 @@
     }
 
     .loc-info {
-      padding: 34px;
+      padding: 32px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 22px;
+      gap: 20px;
     }
 
     .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       align-self: flex-start;
-      padding: 6px 12px;
+      padding: 5px 12px;
       border-radius: var(--r-pill);
       background: #EDF9F1;
       color: #1F7A43;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .status-pill.closed {
@@ -1387,36 +1366,35 @@
     }
 
     .status-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: currentColor;
     }
 
     .loc-address-head {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 6px;
+      gap: 10px;
+      margin-bottom: 4px;
     }
 
     .loc-address-head h3 {
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 700;
       line-height: 1.2;
       color: var(--ink);
     }
 
     .copy-addr-btn {
-      padding: 7px 12px;
+      padding: 6px 12px;
       border-radius: var(--r-pill);
       background: var(--surface-soft);
       color: var(--accent);
       font-size: 12px;
       font-weight: 600;
       white-space: nowrap;
-      transition: background-color 0.2s, color 0.2s;
       flex-shrink: 0;
     }
 
@@ -1426,9 +1404,9 @@
     }
 
     .loc-subaddr {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--ink-muted);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .route-steps {
@@ -1440,15 +1418,14 @@
     .route-step {
       display: flex;
       align-items: flex-start;
-      gap: 12px;
-      padding: 12px 14px;
+      gap: 11px;
+      padding: 11px 13px;
       border-radius: var(--r-md);
       background: var(--bg);
       border: 1px solid transparent;
-      cursor: pointer;
-      transition: background-color 0.2s, border-color 0.2s;
       text-align: left;
       width: 100%;
+      transition: background-color 0.2s, border-color 0.2s;
     }
 
     .route-step:hover,
@@ -1458,13 +1435,13 @@
     }
 
     .step-badge {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       background: var(--accent);
       color: #FFFFFF;
       font-family: var(--font-head);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       display: flex;
       align-items: center;
@@ -1475,23 +1452,23 @@
 
     .route-step strong {
       display: block;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink);
-      margin-bottom: 2px;
+      margin-bottom: 1px;
     }
 
     .route-step span {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-secondary);
-      line-height: 1.4;
+      line-height: 1.38;
     }
 
     .loc-meta-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      padding: 16px 0;
+      padding: 14px 0;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
@@ -1500,32 +1477,29 @@
       display: block;
       font-size: 11.5px;
       color: var(--ink-muted);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .loc-meta-grid a,
     .loc-meta-grid strong {
       font-family: var(--font-head);
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--ink);
-    }
-
-    .loc-meta-grid a:hover {
-      color: var(--accent);
     }
 
     .loc-actions {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
+      margin-top: 14px;
     }
 
-    /* Правая часть: наша 100% авторская векторная карта */
+    /* Авторская векторная карта */
     .custom-map-wrap {
       position: relative;
       background: #F4F0F9;
-      min-height: 500px;
+      min-height: 490px;
       display: flex;
       flex-direction: column;
       overflow: hidden;
@@ -1534,9 +1508,9 @@
 
     .map-top-bar {
       position: absolute;
-      top: 16px;
-      left: 16px;
-      right: 16px;
+      top: 14px;
+      left: 14px;
+      right: 14px;
       z-index: 5;
       display: flex;
       justify-content: space-between;
@@ -1547,49 +1521,49 @@
 
     .map-hint-pill {
       pointer-events: auto;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       border: 1px solid var(--line);
       border-radius: var(--r-pill);
-      padding: 8px 14px;
-      font-size: 12.5px;
+      padding: 7px 13px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--ink);
       box-shadow: var(--shadow-sm);
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .map-hint-pill i {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--accent);
       display: inline-block;
+      flex-shrink: 0;
     }
 
     .map-zoom-controls {
       pointer-events: auto;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .map-ctrl-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.95);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.96);
       border: 1px solid var(--line);
       color: var(--ink);
       font-family: var(--font-head);
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 600;
       display: flex;
       align-items: center;
       justify-content: center;
       box-shadow: var(--shadow-sm);
-      transition: background-color 0.2s, color 0.2s;
     }
 
     .map-ctrl-btn:hover {
@@ -1597,8 +1571,13 @@
       color: #FFFFFF;
     }
 
-    .svg-stage {
+    .svg-box {
       flex: 1;
+      width: 100%;
+      position: relative;
+    }
+
+    .svg-stage {
       width: 100%;
       height: 100%;
       display: block;
@@ -1606,7 +1585,7 @@
 
     #mapViewport {
       transform-origin: 330px 235px;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .map-pulse {
@@ -1616,8 +1595,8 @@
 
     @keyframes svgPulse {
       0% { transform: scale(1); opacity: 0.55; }
-      75% { transform: scale(2.3); opacity: 0; }
-      100% { transform: scale(2.3); opacity: 0; }
+      75% { transform: scale(2.2); opacity: 0; }
+      100% { transform: scale(2.2); opacity: 0; }
     }
 
     .map-route-dash {
@@ -1641,99 +1620,94 @@
 
     .map-bottom-bar {
       position: absolute;
-      left: 16px;
-      right: 16px;
-      bottom: 16px;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
       z-index: 5;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      padding: 12px 16px;
+      padding: 12px 15px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
       box-shadow: var(--shadow-md);
     }
 
     .map-bottom-bar div {
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-secondary);
     }
 
     .map-bottom-bar strong {
       display: block;
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--ink);
     }
 
     .map-ext-links {
       display: flex;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
     /* ================= FOOTER ================= */
     .footer {
       background: #1E1729;
       color: rgba(255, 255, 255, 0.78);
-      padding: 42px 0 calc(32px + env(safe-area-inset-bottom));
+      padding: 38px 0 calc(28px + env(safe-area-inset-bottom));
     }
 
     .footer-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       flex-wrap: wrap;
-      padding-bottom: 24px;
+      padding-bottom: 20px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     .footer-logo {
       background: #FFFFFF;
-      padding: 6px 12px;
-      border-radius: 12px;
+      padding: 5px 10px;
+      border-radius: 10px;
       display: inline-flex;
     }
 
     .footer-logo img {
-      height: 32px;
+      height: 30px;
     }
 
     .footer-nav {
       display: flex;
-      gap: 20px;
+      gap: 18px;
       flex-wrap: wrap;
-      font-size: 13.5px;
-    }
-
-    .footer-nav a:hover {
-      color: #F4C8D9;
+      font-size: 13px;
     }
 
     .footer-bottom {
-      padding-top: 20px;
+      padding-top: 16px;
       display: flex;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
-      font-size: 12.5px;
-      color: rgba(255, 255, 255, 0.54);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.52);
     }
 
-    /* ================= МОДАЛЬНЫЕ ОКНА И ТОСТ ================= */
+    /* ================= МОДАЛКИ И ТОСТ ================= */
     .modal-bg {
       position: fixed;
       inset: 0;
       z-index: 500;
-      background: rgba(22, 16, 32, 0.64);
+      background: rgba(22, 16, 32, 0.65);
       backdrop-filter: blur(8px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 18px;
+      padding: 16px;
     }
 
     .modal-bg.open {
@@ -1742,68 +1716,68 @@
 
     .modal-card {
       width: 100%;
-      max-width: 450px;
-      max-height: 90vh;
+      max-width: 440px;
+      max-height: 88vh;
       overflow-y: auto;
       background: #FFFFFF;
       border-radius: var(--r-xl);
-      padding: 30px 26px;
+      padding: 26px 22px;
       position: relative;
-      box-shadow: 0 28px 70px rgba(22, 16, 32, 0.3);
+      box-shadow: 0 24px 64px rgba(22, 16, 32, 0.3);
     }
 
     .modal-x {
       position: absolute;
       top: 14px;
       right: 14px;
-      width: 38px;
-      height: 38px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       background: var(--surface-soft);
       color: var(--accent);
-      font-size: 20px;
+      font-size: 19px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
     .modal-card h3 {
-      font-size: 23px;
+      font-size: 21px;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .modal-card p {
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink-secondary);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .modal-summary {
       background: var(--surface-soft);
       border-radius: var(--r-md);
-      padding: 13px 15px;
-      margin-bottom: 16px;
-      font-size: 13.5px;
-      line-height: 1.5;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      line-height: 1.45;
     }
 
     .field {
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .field label {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--ink-secondary);
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .field input {
       width: 100%;
-      min-height: 46px;
-      padding: 11px 14px;
+      min-height: 44px;
+      padding: 10px 13px;
       border-radius: 12px;
       border: 1px solid var(--line-strong);
       background: var(--bg);
@@ -1818,28 +1792,26 @@
     }
 
     .lightbox-photo {
-      max-width: 92vw;
-      max-height: 84vh;
-      border-radius: 18px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      max-width: 94vw;
+      max-height: 82vh;
+      border-radius: 16px;
     }
 
     .toast {
       position: fixed;
-      top: 86px;
+      top: 72px;
       left: 50%;
-      transform: translateX(-50%) translateY(-16px);
+      transform: translateX(-50%) translateY(-14px);
       z-index: 600;
       background: #1E1729;
       color: #FFFFFF;
-      padding: 10px 18px;
+      padding: 9px 16px;
       border-radius: var(--r-pill);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-      box-shadow: 0 12px 28px rgba(30, 23, 41, 0.28);
+      transition: opacity 0.22s ease, transform 0.22s ease;
       white-space: nowrap;
     }
 
@@ -1848,7 +1820,7 @@
       transform: translateX(-50%) translateY(0);
     }
 
-    /* ================= АДАПТАЦИЯ ПОД ПЛАНШЕТ И ТЕЛЕФОН ================= */
+    /* ================= ПЛАНШЕТ ================= */
     @media (max-width: 1024px) {
       .nav, .phone-link, .brand-info {
         display: none;
@@ -1862,168 +1834,432 @@
       .custom-map-wrap {
         border-left: none;
         border-top: 1px solid var(--line);
-        min-height: 420px;
       }
-      .strip-grid, .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .ratings-bar, .reviews-grid, .extras-row, .faq-grid {
+      .faq-grid {
         grid-template-columns: 1fr;
       }
     }
 
-    @media (max-width: 720px) {
+    /* ================= ЧИСТАЯ МОБИЛЬНАЯ ВЕРСИЯ (КАК НАТИВНОЕ ПРИЛОЖЕНИЕ) ================= */
+    @media (max-width: 768px) {
       .container {
         padding: 0 16px;
       }
+
+      /* Шапка — максимально лёгкая */
       .header-row {
-        height: 64px;
+        height: 58px;
       }
       .brand img {
-        height: 40px;
+        height: 34px;
       }
+      .header-right .btn-sm {
+        min-height: 36px;
+        padding: 7px 14px;
+        font-size: 12.5px;
+      }
+
+      /* Секции — плотный, аккуратный ритм без пустот и воды */
       .section {
-        padding: 54px 0;
+        padding: 40px 0;
       }
       .section-top {
-        margin-bottom: 24px;
+        margin-bottom: 18px;
+        align-items: flex-end;
+        gap: 8px;
       }
+      .pill-label {
+        font-size: 10.5px;
+        padding: 4px 10px;
+        margin-bottom: 6px;
+      }
+      h2 {
+        font-size: 22px;
+      }
+      .section-desc {
+        display: none;
+      }
+      .swipe-hint {
+        display: inline-block;
+      }
+
+      /* HERO: умещается в 1 экран телефона, ничего лишнего */
       .hero {
-        padding: 20px 0 44px;
+        padding: 14px 0 28px;
+      }
+      .hero-wrap {
+        gap: 16px;
+      }
+      .hero-bento {
+        order: -1;
+        display: block;
+      }
+      .bento-promo-tile,
+      .bento-neon-tile {
+        display: none;
+      }
+      .bento-photo-main {
+        height: 205px;
+        border-radius: 20px;
+        border-width: 3px;
+      }
+      .bento-badge-rating {
+        top: 10px;
+        left: 10px;
+        font-size: 11.5px;
+        padding: 5px 10px;
       }
       .metro-chip {
-        font-size: 12px;
-        margin-bottom: 14px;
+        display: none;
+      }
+      .hero h1 {
+        font-size: 25px;
+        margin-bottom: 8px;
       }
       .hero-lead {
-        font-size: 15px;
-        margin-bottom: 20px;
+        font-size: 14px;
+        line-height: 1.48;
+        margin-bottom: 16px;
       }
       .hero-btns {
-        flex-direction: column;
-        align-items: stretch;
-        margin-bottom: 22px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-bottom: 16px;
       }
       .hero-btns .btn {
         width: 100%;
+        min-height: 46px;
       }
       .hero-metrics {
         gap: 8px;
       }
       .metric-card {
-        padding: 12px 10px;
-        border-radius: 16px;
+        padding: 10px 8px;
+        border-radius: 14px;
+        text-align: center;
       }
       .metric-card strong {
-        font-size: 18px;
+        font-size: 16px;
+        margin-bottom: 1px;
       }
       .metric-card span {
-        font-size: 11.5px;
+        font-size: 11px;
+        line-height: 1.25;
       }
-      .hero-bento {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 220px 155px;
-        gap: 10px;
+
+      /* Убираем дублирующую полосу преимуществ на мобилке */
+      .strip {
+        display: none;
       }
-      .bento-photo-main {
-        grid-column: 1 / 3;
-        grid-row: 1 / 2;
+
+      /* АКЦИИ: компактная горизонтальная свайп-карусель */
+      .offers-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 12px;
+        margin: 0 -16px;
+        padding: 2px 16px 10px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
       }
-      .bento-promo-tile {
-        padding: 15px;
-        border-radius: 20px;
-      }
-      .bento-promo-tile strong {
-        font-size: 26px;
-      }
-      .bento-promo-tile p {
-        font-size: 11.5px;
-      }
-      .bento-neon-tile {
-        border-radius: 20px;
-      }
-      .strip-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-      }
-      .strip-item {
-        font-size: 12.5px;
-        gap: 8px;
-      }
-      .strip-dot {
-        width: 28px;
-        height: 28px;
-        font-size: 13px;
-      }
-      .offers-grid, .price-grid, .values-grid {
-        grid-template-columns: 1fr;
+      .offers-grid::-webkit-scrollbar {
+        display: none;
       }
       .offer-card {
-        padding: 22px 20px;
+        flex: 0 0 83%;
+        scroll-snap-align: start;
+        padding: 18px;
+        border-radius: 20px;
+        gap: 14px;
+      }
+      .offer-card h3 {
+        font-size: 17px;
+      }
+      .offer-card p {
+        font-size: 13px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .offer-price {
+        font-size: 21px;
       }
       .offer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        padding-top: 12px;
       }
-      .offer-bottom .btn {
-        width: 100%;
-      }
+
+      /* ПРАЙС: чистый компактный список без жирных коробок */
       .price-controls {
         flex-direction: column;
         align-items: stretch;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .tabs-scroll {
+        margin: 0 -16px;
+        padding: 0 16px;
+      }
+      .tab-btn {
+        min-height: 36px;
+        padding: 7px 14px;
+        font-size: 13px;
       }
       .search-box {
         width: 100%;
         flex: none;
       }
+      .price-group-title {
+        font-size: 13.5px;
+        margin: 14px 0 8px;
+      }
+      .price-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+      }
       .price-item {
-        padding: 13px 14px;
+        border-radius: 0;
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid var(--line);
+        padding: 12px 13px;
+      }
+      .price-item:last-child {
+        border-bottom: none;
+      }
+      .price-item.selected {
+        background: var(--surface-soft);
       }
       .price-item h4 {
+        font-size: 13.5px;
+      }
+      .price-item small {
+        font-size: 11.5px;
+      }
+      .price-num strong {
         font-size: 14px;
       }
-      .extra-tile {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 20px;
+      .plus-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
       }
-      .extra-tile .btn {
+      .price-bottom-cta {
+        margin-top: 16px;
+        padding-top: 14px;
+      }
+      .price-bottom-cta p {
+        display: none;
+      }
+      .price-bottom-cta .btn {
         width: 100%;
       }
+
+      /* О СТУДИИ: компактно (фото + 2x2 мини-карточки) */
+      .about-grid {
+        gap: 18px;
+      }
+      .team-bar {
+        padding: 12px 14px;
+      }
+      .team-bar strong {
+        font-size: 14px;
+      }
+      .team-bar span {
+        font-size: 11.5px;
+      }
+      .values-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 14px;
+      }
+      .value-box {
+        padding: 12px;
+        border-radius: 14px;
+      }
+      .value-box h3 {
+        font-size: 13px;
+        margin-bottom: 3px;
+      }
+      .value-box p {
+        font-size: 11.5px;
+        line-height: 1.38;
+      }
+
+      /* АТМОСФЕРА: горизонтальная свайп-галерея */
       .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
         gap: 10px;
+        margin: 0 -16px;
+        padding: 2px 16px 8px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
       }
-      .photo-cap {
-        padding: 28px 12px 12px;
+      .gallery-grid::-webkit-scrollbar {
+        display: none;
       }
-      .photo-cap strong {
+      .photo-tile {
+        flex: 0 0 66%;
+        scroll-snap-align: start;
+        aspect-ratio: 4 / 5;
+        border-radius: 16px;
+      }
+      .extras-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .extra-tile {
+        padding: 16px;
+        border-radius: 16px;
+        gap: 12px;
+      }
+      .extra-tile h3 {
+        font-size: 15px;
+      }
+      .extra-tile p {
+        font-size: 12px;
+      }
+      .extra-tile .btn-sm {
+        padding: 8px 14px;
+        font-size: 12.5px;
+      }
+
+      /* ОТЗЫВЫ: 3 оценки в ОДНУ строку + карусель отзывов */
+      .ratings-bar {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .rating-card {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        padding: 11px 6px;
+        border-radius: 14px;
+        gap: 2px;
+      }
+      .rating-val {
+        font-size: 20px;
+        line-height: 1.1;
+      }
+      .stars {
+        display: none;
+      }
+      .rating-card strong {
+        font-size: 12px;
+      }
+      .rating-card span {
+        font-size: 10.5px;
+      }
+      .reviews-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 10px;
+        margin: 0 -16px;
+        padding: 2px 16px 8px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .reviews-grid::-webkit-scrollbar {
+        display: none;
+      }
+      .review-box {
+        flex: 0 0 84%;
+        scroll-snap-align: start;
+        padding: 16px;
+        border-radius: 16px;
+      }
+      .review-box p {
         font-size: 13px;
       }
+
+      /* FAQ */
+      .faq-section {
+        padding: 36px 0 8px;
+      }
+      .faq-q {
+        padding: 13px 14px;
+        font-size: 13.5px;
+      }
+      .faq-a {
+        padding: 0 14px 14px;
+        font-size: 12.5px;
+      }
+
+      /* ЛОКАЦИЯ И КАРТА: схема 100% открыта, плашки не перекрывают карту */
+      .location-card {
+        border-radius: 20px;
+      }
       .loc-info {
-        padding: 22px 18px;
+        padding: 18px 16px;
+        gap: 14px;
       }
       .loc-address-head {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+      .loc-address-head h3 {
+        font-size: 19px;
+      }
+      .loc-subaddr {
+        font-size: 12.5px;
+        margin-bottom: 12px;
+      }
+      .route-step {
+        padding: 10px 11px;
       }
       .loc-meta-grid {
-        grid-template-columns: 1fr;
+        padding: 12px 0;
+        gap: 10px;
       }
-      .loc-actions .btn {
-        flex: 1 1 auto;
+      .loc-meta-grid a,
+      .loc-meta-grid strong {
+        font-size: 13.5px;
       }
+      .loc-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .loc-actions .btn-primary {
+        grid-column: 1 / 3;
+      }
+
       .custom-map-wrap {
-        min-height: 390px;
+        min-height: 0;
       }
-      .map-hint-pill {
-        font-size: 11.5px;
-        padding: 6px 11px;
-        max-width: calc(100% - 46px);
+      .map-top-bar {
+        position: static;
+        padding: 12px 12px 8px;
+        background: #F4F0F9;
+        align-items: center;
+      }
+      .map-zoom-controls {
+        flex-direction: row;
+      }
+      .map-ctrl-btn {
+        width: 32px;
+        height: 32px;
+      }
+      .svg-box {
+        height: 270px;
       }
       .map-bottom-bar {
-        left: 12px;
-        right: 12px;
-        bottom: 12px;
+        position: static;
+        border: none;
+        border-top: 1px solid var(--line);
+        border-radius: 0;
+        box-shadow: none;
         padding: 12px;
       }
       .map-ext-links {
@@ -2032,18 +2268,30 @@
       .map-ext-links .btn {
         flex: 1;
       }
+
+      /* Компактная полоска калькулятора внизу */
       .calc-bar {
-        border-radius: 20px;
-        flex-direction: column;
-        align-items: stretch;
-        padding: 14px 16px;
-        gap: 10px;
+        padding: 8px 10px 8px 14px;
+        border-radius: 18px;
       }
-      .calc-actions {
-        justify-content: space-between;
+      .calc-text {
+        font-size: 12px;
       }
-      .calc-actions .btn {
-        flex: 1;
+      .calc-text .calc-mins {
+        display: none;
+      }
+      .calc-actions .btn-sm {
+        min-height: 36px;
+        padding: 7px 14px;
+        font-size: 12.5px;
+      }
+
+      .footer {
+        padding: 28px 0 calc(24px + env(safe-area-inset-bottom));
+      }
+      .footer-nav {
+        gap: 14px;
+        font-size: 12.5px;
       }
     }
   </style>
@@ -2054,7 +2302,7 @@
   <header class="header">
     <div class="container header-row">
       <a href="#" class="brand">
-        <img src="img/8f6b3879-487f-4368-8c7e-ec299dbf18cf.png" alt="SLASTI логотип" />
+        <img src="img/8f6b3879-487f-4368-8c7e-ec299dbf18cf.png" alt="SLASTI" />
         <div class="brand-info">
           <strong>Апарт-комплекс VALO</strong>
           <span>ул. Салова, 61 · м. Бухарестская</span>
@@ -2072,7 +2320,7 @@
       <div class="header-right">
         <a href="tel:+79110130811" class="phone-link">+7 (911) 013-08-11</a>
         <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Записаться</a>
-        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню">
+        <button type="button" class="burger" id="burgerBtn" aria-label="Меню">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <line x1="3" y1="7" x2="21" y2="7"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -2086,7 +2334,7 @@
   <div class="mobile-drawer" id="mobileDrawer">
     <a href="#offers" class="m-item">Акции и комбо</a>
     <a href="#prices" class="m-item">Услуги и цены</a>
-    <a href="#about" class="m-item">О студии и команде</a>
+    <a href="#about" class="m-item">О студии</a>
     <a href="#atmosphere" class="m-item">Атмосфера</a>
     <a href="#faq" class="m-item">Частые вопросы</a>
     <a href="#contacts" class="m-item">Как найти в VALO</a>
@@ -2108,8 +2356,7 @@
         <h1>Студия <span>бережной</span> депиляции и маникюра в VALO</h1>
 
         <p class="hero-lead">
-          Деликатная депиляция без боли, диодный лазер Magic и безупречный маникюр в одном визите.
-          Собственная сахарная паста SLASTI и мастера с опытом более 7 лет.
+          Депиляция без боли, диодный лазер Magic и безупречный маникюр в одном визите. 3 минуты от м. Бухарестская.
         </p>
 
         <div class="hero-btns">
@@ -2122,22 +2369,22 @@
         <div class="hero-metrics">
           <div class="metric-card">
             <strong>5.0 ★</strong>
-            <span>418+ отзывов на Яндексе</span>
+            <span>418+ отзывов</span>
           </div>
           <div class="metric-card">
             <strong>7+ лет</strong>
-            <span>бережного ухода</span>
+            <span>опыта мастеров</span>
           </div>
           <div class="metric-card">
             <strong>15 мин</strong>
-            <span>шугаринг бикини</span>
+            <span>бикини без боли</span>
           </div>
         </div>
       </div>
 
       <div class="hero-bento">
         <div class="bento-photo-main">
-          <span class="bento-badge-rating"><i>★</i> 5.0 · Хорошее место 2026</span>
+          <span class="bento-badge-rating"><i>★</i> 5.0 · VALO, Салова 61</span>
           <img src="img/4c297c62-f22e-415d-bd82-9de7b9e1b364.jpg" alt="Интерьер студии SLASTI в VALO" />
         </div>
 
@@ -2145,7 +2392,7 @@
           <small>Первый визит</small>
           <div>
             <strong>−50%</strong>
-            <p>на диодный лазер Magic — любые зоны от 400 ₽</p>
+            <p>на диодный лазер Magic — зоны от 400 ₽</p>
           </div>
         </div>
 
@@ -2156,25 +2403,13 @@
     </div>
   </section>
 
-  <!-- ================= ПОЛОСА ДОВЕРИЯ ================= -->
+  <!-- ================= ПОЛОСА ДОВЕРИЯ (ДЕСКТОП) ================= -->
   <div class="strip">
     <div class="container strip-grid">
-      <div class="strip-item">
-        <span class="strip-dot">✦</span>
-        <span>Своя сахарная паста SLASTI</span>
-      </div>
-      <div class="strip-item">
-        <span class="strip-dot">✧</span>
-        <span>Лазер Magic с охлаждением</span>
-      </div>
-      <div class="strip-item">
-        <span class="strip-dot">♡</span>
-        <span>Кофе и Zielinski &amp; Rozen</span>
-      </div>
-      <div class="strip-item">
-        <span class="strip-dot">◷</span>
-        <span>Ежедневно 10:00 – 22:00</span>
-      </div>
+      <div class="strip-item"><span class="strip-dot">✦</span><span>Своя сахарная паста SLASTI</span></div>
+      <div class="strip-item"><span class="strip-dot">✧</span><span>Лазер Magic с охлаждением</span></div>
+      <div class="strip-item"><span class="strip-dot">♡</span><span>Кофе и Zielinski &amp; Rozen</span></div>
+      <div class="strip-item"><span class="strip-dot">◷</span><span>Ежедневно 10:00 – 22:00</span></div>
     </div>
   </div>
 
@@ -2186,8 +2421,9 @@
           <span class="pill-label">Акции и комбо</span>
           <h2>Выгодные поводы <span>познакомиться</span></h2>
         </div>
+        <span class="swipe-hint">Листайте →</span>
         <p class="section-desc">
-          Спецпредложения для новых гостей и выгодные комплексы — можно совместить депиляцию и маникюр в один спокойный визит.
+          Спецпредложения для новых гостей и выгодные комплексы — можно совместить депиляцию и маникюр за один визит.
         </p>
       </div>
 
@@ -2195,44 +2431,44 @@
         <article class="offer-card dark-photo">
           <img src="img/b604671f-93c9-48c0-bd4f-d16830e405b1.png" alt="Лазерная эпиляция -50%" loading="lazy" />
           <div>
-            <span class="offer-tag">Знакомство со студией · −50%</span>
-            <h3>Лазерная эпиляция на диодном лазере Magic</h3>
-            <p>Комфортные вспышки с охлаждением и стойкий результат на годы за курс 6–8 процедур. Скидка 50% на любые зоны в первый визит.</p>
+            <span class="offer-tag">Знакомство · −50%</span>
+            <h3>Лазерная эпиляция Magic</h3>
+            <p>Скидка 50% на любые зоны в первый визит. Комфортное охлаждение и стойкий результат.</p>
           </div>
           <div class="offer-bottom">
             <div>
               <div class="offer-price">от 400 ₽</div>
-              <span class="offer-old">Бикини тотальное — 1 350 ₽ вместо 2 700 ₽</span>
+              <span class="offer-old">Бикини 1 350 ₽ вместо 2 700 ₽</span>
             </div>
-            <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Забрать −50%</a>
+            <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Забрать</a>
           </div>
         </article>
 
         <article class="offer-card highlight">
           <div>
             <span class="offer-tag">Комбо · Выгода 400 ₽</span>
-            <h3>Маникюр + педикюр за один визит</h3>
-            <p>Снятие покрытия SLASTI, выравнивание базой, однотонное покрытие + аппаратная обработка пальцев и стоп с покрытием.</p>
+            <h3>Маникюр + педикюр</h3>
+            <p>Полный уход за руками и стопами с покрытием за один визит — экономия времени и бюджета.</p>
           </div>
           <div class="offer-bottom">
             <div>
               <div class="offer-price">5 300 ₽</div>
-              <span class="offer-old"><s>5 700 ₽</s> · экономия 400 ₽</span>
+              <span class="offer-old"><s>5 700 ₽</s> · выгода 400 ₽</span>
             </div>
-            <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Выбрать комбо</a>
+            <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Выбрать</a>
           </div>
         </article>
 
         <article class="offer-card">
           <div>
             <span class="offer-tag">Хит студии</span>
-            <h3>Шугаринг бикини за 15 минут</h3>
-            <p>«Не успеете и глазом моргнуть». Быстрая и бережная техника на фирменной сахарной пасте без раздражения.</p>
+            <h3>Шугаринг бикини за 15 мин</h3>
+            <p>Быстрая и бережная техника на собственной пасте SLASTI — «не успеете и глазом моргнуть».</p>
           </div>
           <div class="offer-bottom">
             <div>
               <div class="offer-price">1 800 ₽</div>
-              <span class="offer-old">Длительность — всего 15 минут</span>
+              <span class="offer-old">Длительность ~15 минут</span>
             </div>
             <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-soft btn-sm">Записаться</a>
           </div>
@@ -2241,13 +2477,13 @@
         <article class="offer-card">
           <div>
             <span class="offer-tag">Топ-мастера</span>
-            <h3>Идеальный маникюр «Всё включено»</h3>
-            <p>Аккуратная обработка, идеальная архитектура и однотонное покрытие из большой палитры оттенков.</p>
+            <h3>Маникюр «Всё включено»</h3>
+            <p>Снятие, выравнивание и идеальное однотонное покрытие из большой палитры без доплат.</p>
           </div>
           <div class="offer-bottom">
             <div>
               <div class="offer-price">2 700 ₽</div>
-              <span class="offer-old">Без скрытых доплат · ~90 минут</span>
+              <span class="offer-old">Без скрытых доплат · ~90 мин</span>
             </div>
             <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-soft btn-sm">Записаться</a>
           </div>
@@ -2256,16 +2492,16 @@
     </div>
   </section>
 
-  <!-- ================= КОМПАКТНЫЙ ИНТЕРАКТИВНЫЙ ПРАЙС ================= -->
+  <!-- ================= КОМПАКТНЫЙ ПРАЙС ================= -->
   <section class="section price-section" id="prices">
     <div class="container">
       <div class="section-top">
         <div>
           <span class="pill-label">Услуги и цены</span>
-          <h2>Прайс <span>SLASTI</span> без скрытых доплат</h2>
+          <h2>Прайс <span>SLASTI</span></h2>
         </div>
         <p class="section-desc">
-          Выберите категорию или воспользуйтесь поиском. Нажмите <strong>«+»</strong> у нужных услуг, чтобы сразу увидеть итог визита.
+          Выберите категорию или найдите услугу через поиск. Нажмите «+», чтобы рассчитать стоимость визита.
         </p>
       </div>
 
@@ -2273,7 +2509,7 @@
         <div class="tabs-scroll">
           <div class="tabs" id="priceTabs" role="tablist">
             <button type="button" class="tab-btn active" data-tab="laser">Лазер −50%</button>
-            <button type="button" class="tab-btn" data-tab="depil">Депиляция (Ж / М)</button>
+            <button type="button" class="tab-btn" data-tab="depil">Депиляция</button>
             <button type="button" class="tab-btn" data-tab="nails">Маникюр и педикюр</button>
             <button type="button" class="tab-btn" data-tab="brows">Брови и перманент</button>
             <button type="button" class="tab-btn" data-tab="body">Косметология и массаж</button>
@@ -2281,11 +2517,11 @@
         </div>
 
         <div class="search-box">
-          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <circle cx="11" cy="11" r="7"></circle>
             <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
           </svg>
-          <input type="text" id="priceSearch" placeholder="Найти услугу (маникюр, бикини, RF)..." autocomplete="off" />
+          <input type="text" id="priceSearch" placeholder="Найти услугу (бикини, маникюр, RF)..." autocomplete="off" />
           <button type="button" class="search-clear" id="clearSearchBtn" aria-label="Очистить поиск">×</button>
         </div>
       </div>
@@ -2293,7 +2529,7 @@
       <div id="priceContainer"></div>
 
       <div class="price-bottom-cta">
-        <p>Также выполняем электроэпиляцию, мужской лазер и дизайны ногтей — всё доступно в онлайн-записи.</p>
+        <p>Также доступны электроэпиляция, мужской лазер и дизайны ногтей — всё в онлайн-записи.</p>
         <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
           Открыть расписание SONLINE →
         </a>
@@ -2308,36 +2544,33 @@
         <img src="img/be8f9fd5-a81a-4ea2-87b3-a01e32c63c17.png" alt="Команда мастеров SLASTI" loading="lazy" />
         <div class="team-bar">
           <div>
-            <strong>Команда мастеров SLASTI</strong>
-            <span>Работают со студией с открытия · забота в каждом движении</span>
+            <strong>Команда SLASTI</strong>
+            <span>Мастера работают с нами с открытия</span>
           </div>
-          <span class="year-badge">7+ лет опыта</span>
+          <span class="year-badge">7+ лет</span>
         </div>
       </div>
 
       <div>
         <span class="pill-label">О студии</span>
-        <h2>Бережный сервис, куда <span>хочется</span> возвращаться</h2>
-        <p class="section-desc" style="max-width: 100%; margin-top: 12px;">
-          Мы убрали всё, за что не любят салоны: спешку, боль и навязывание допуслуг. Оставили сильных мастеров, проверенные материалы и спокойную атмосферу.
-        </p>
+        <h2>Бережно, <span>без боли</span> и спешки</h2>
 
         <div class="values-grid">
           <div class="value-box">
-            <h3>Своя паста SLASTI</h3>
-            <p>Фирменный бренд сахарной пасты и уходовой косметики — мягкий захват без травмирования кожи.</p>
+            <h3>Своя паста</h3>
+            <p>Фирменная паста SLASTI — мягкий захват без раздражения.</p>
           </div>
           <div class="value-box">
-            <h3>Аппарат Magic</h3>
-            <p>Диодный лазер с контактным охлаждением для комфортных процедур в деликатных зонах.</p>
+            <h3>Лазер Magic</h3>
+            <p>Диодный аппарат с мощным охлаждением для нежных зон.</p>
           </div>
           <div class="value-box">
-            <h3>Свой учебный центр</h3>
-            <p>Обучаем мастеров шугарингу и воску с нуля — строгие стандарты техники и стерильности по СанПиН.</p>
+            <h3>Стерильность</h3>
+            <p>Строго по СанПиН + собственный учебный центр мастеров.</p>
           </div>
           <div class="value-box">
-            <h3>Бесплатная консультация</h3>
-            <p>Честно подберём метод под вашу кожу: лазер, шугаринг, воск или электроэпиляцию без уговоров.</p>
+            <h3>Консультация 0 ₽</h3>
+            <p>Честно подберём метод удаления волос без навязывания.</p>
           </div>
         </div>
       </div>
@@ -2345,15 +2578,16 @@
   </section>
 
   <!-- ================= АТМОСФЕРА ================= -->
-  <section class="section" id="atmosphere" style="padding-top: 10px;">
+  <section class="section" id="atmosphere" style="padding-top: 8px;">
     <div class="container">
       <div class="section-top">
         <div>
-          <span class="pill-label">Атмосфера в VALO</span>
-          <h2>Пространство, где можно <span>выдохнуть</span></h2>
+          <span class="pill-label">Атмосфера</span>
+          <h2>Пространство в <span>VALO</span></h2>
         </div>
+        <span class="swipe-hint">Листайте →</span>
         <p class="section-desc">
-          Светлые кабинеты, ароматы Zielinski &amp; Rozen, кофе, сладости и идеальная чистота. Нажмите на фото для увеличения.
+          Светлые кабинеты, ароматы Zielinski &amp; Rozen, кофе и сладости. Нажмите на фото, чтобы приблизить.
         </p>
       </div>
 
@@ -2361,8 +2595,8 @@
         <div class="photo-tile" data-src="img/06e3702e-31c8-4327-b0b8-9e3239cda9f4.png">
           <img src="img/06e3702e-31c8-4327-b0b8-9e3239cda9f4.png" style="object-position: center bottom;" alt="Зона ожидания SLASTI" loading="lazy" />
           <div class="photo-cap">
-            <strong>Уютная зона отдыха</strong>
-            <span>Кресло-ракушка и спокойный свет</span>
+            <strong>Зона отдыха</strong>
+            <span>Уютные кресла и мягкий свет</span>
           </div>
         </div>
 
@@ -2370,15 +2604,15 @@
           <img src="img/a5158e15-c6fb-40f9-a85d-e376829d43af.png" alt="Детали сервиса SLASTI" loading="lazy" />
           <div class="photo-cap">
             <strong>Забота в деталях</strong>
-            <span>Zielinski &amp; Rozen, сладости и Wi-Fi</span>
+            <span>Zielinski &amp; Rozen, кофе и Wi-Fi</span>
           </div>
         </div>
 
         <div class="photo-tile" data-src="img/b48e2ef6-c4dd-4ec6-9738-32a6af59efb3.png">
-          <img src="img/b48e2ef6-c4dd-4ec6-9738-32a6af59efb3.png" style="object-position: center 62%;" alt="Интерьер студии SLASTI" loading="lazy" />
+          <img src="img/b48e2ef6-c4dd-4ec6-9738-32a6af59efb3.png" style="object-position: center 62%;" alt="Интерьер SLASTI" loading="lazy" />
           <div class="photo-cap">
-            <strong>Бутиковая эстетика</strong>
-            <span>Идеальная чистота в каждом уголке</span>
+            <strong>Чистота и стиль</strong>
+            <span>Бутиковый интерьер в VALO</span>
           </div>
         </div>
 
@@ -2386,7 +2620,7 @@
           <img src="img/b604671f-93c9-48c0-bd4f-d16830e405b1.png" alt="Фотозона Сияй" loading="lazy" />
           <div class="photo-cap">
             <strong>Настроение «Сияй»</strong>
-            <span>Лёгкость после каждого визита</span>
+            <span>Лёгкость после визита</span>
           </div>
         </div>
       </div>
@@ -2395,17 +2629,17 @@
         <div class="extra-tile blush">
           <div>
             <h3>Подарочные сертификаты</h3>
-            <p>На любую сумму или конкретную процедуру — эстетичный подарок близким.</p>
+            <p>На любую сумму или процедуру — красивый подарок близким.</p>
           </div>
           <button type="button" class="btn btn-outline btn-sm" data-modal-topic="Подарочный сертификат">Заказать</button>
         </div>
 
         <div class="extra-tile">
           <div>
-            <h3>Обучение и косметика SLASTI</h3>
-            <p>Базовые курсы, повышение квалификации мастеров и фирменная сахарная паста.</p>
+            <h3>Обучение и паста SLASTI</h3>
+            <p>Курсы шугаринга и воска + фирменная косметика студии.</p>
           </div>
-          <button type="button" class="btn btn-soft btn-sm" data-modal-topic="Обучение и паста SLASTI">Узнать детали</button>
+          <button type="button" class="btn btn-soft btn-sm" data-modal-topic="Обучение и паста SLASTI">Детали</button>
         </div>
       </div>
     </div>
@@ -2417,19 +2651,17 @@
       <div class="section-top">
         <div>
           <span class="pill-label" style="background: #FFFFFF;">Репутация</span>
-          <h2>Оценка <span>5.0</span> на всех площадках</h2>
+          <h2>Рейтинг <span>5.0</span> везде</h2>
         </div>
-        <p class="section-desc">
-          Более 500 подтверждённых отзывов — гости чаще всего отмечают скорость, безболезненность и уют.
-        </p>
+        <span class="swipe-hint">Листайте →</span>
       </div>
 
       <div class="ratings-bar">
         <div class="rating-card">
           <div>
             <div class="stars">★★★★★</div>
-            <strong>Яндекс Карты</strong>
-            <span>595 оценок · 418 отзывов · Хорошее место 2026</span>
+            <strong>Яндекс</strong>
+            <span>418 отзывов</span>
           </div>
           <div class="rating-val">5.0</div>
         </div>
@@ -2438,7 +2670,7 @@
           <div>
             <div class="stars">★★★★★</div>
             <strong>2ГИС</strong>
-            <span>49 оценок · 38 отзывов</span>
+            <span>38 отзывов</span>
           </div>
           <div class="rating-val">5.0</div>
         </div>
@@ -2447,7 +2679,7 @@
           <div>
             <div class="stars">★★★★★</div>
             <strong>Profi.ru</strong>
-            <span>90 подтверждённых отзывов</span>
+            <span>90 отзывов</span>
           </div>
           <div class="rating-val">5.0</div>
         </div>
@@ -2455,23 +2687,23 @@
 
       <div class="reviews-grid">
         <article class="review-box">
-          <p>«Боялась идти на шугаринг, но мастер сделала всё буквально за 10 минут — настолько бережно и спокойно, что я даже не напряглась. Атмосфера уютная, угостили вкусным кофе!»</p>
+          <p>«Боялась идти на шугаринг, но мастер сделала всё за 10 минут — настолько бережно и спокойно, что я даже не напряглась. Уютно и вкусный кофе!»</p>
           <div class="review-meta">
             <strong>Екатерина М.</strong>
-            <span>Яндекс Карты · Шугаринг</span>
+            <span>Яндекс · Шугаринг</span>
           </div>
         </article>
 
         <article class="review-box">
-          <p>«Хожу к Алёне на маникюр уже не первый раз — идеальная форма, чистая кутикула, покрытие носится безупречно по 4 недели. Очень удобно, что студия прямо в VALO у метро.»</p>
+          <p>«Хожу к Алёне на маникюр не первый раз — идеальная форма, чистая кутикула, покрытие носится 4 недели. Очень удобно, что студия прямо в VALO.»</p>
           <div class="review-meta">
             <strong>Анна К.</strong>
-            <span>Яндекс Карты · Маникюр</span>
+            <span>Яндекс · Маникюр</span>
           </div>
         </article>
 
         <article class="review-box">
-          <p>«Пришла по акции −50% на лазер Magic и осталась на курс. В кабинетах стерильная чистота, никакого навязывания, всё подробно объяснили на консультации.»</p>
+          <p>«Пришла по акции −50% на лазер Magic и осталась на курс. Стерильная чистота, никакого навязывания, всё спокойно объяснили на консультации.»</p>
           <div class="review-meta">
             <strong>Дарья С.</strong>
             <span>2ГИС · Лазер Magic</span>
@@ -2481,13 +2713,13 @@
     </div>
   </section>
 
-  <!-- ================= ЧАСТЫЕ ВОПРОСЫ (КОМПАКТНЫЙ АККОРДЕОН) ================= -->
+  <!-- ================= ЧАСТЫЕ ВОПРОСЫ ================= -->
   <section class="faq-section" id="faq">
     <div class="container">
       <div class="section-top">
         <div>
           <span class="pill-label">Перед визитом</span>
-          <h2>Ответы на <span>частые</span> вопросы</h2>
+          <h2>Частые <span>вопросы</span></h2>
         </div>
       </div>
 
@@ -2498,50 +2730,50 @@
             <span class="faq-plus">+</span>
           </button>
           <div class="faq-a">
-            Мы специализируемся именно на бережном удалении волос: диодный лазер Magic оснащён мощным контактным охлаждением, а на шугаринге мастера работают быстрой техникой на мягкой пасте SLASTI — процедура бикини занимает около 15 минут.
+            Лазер Magic оснащён контактным охлаждением, а шугаринг выполняется быстрой бережной техникой на мягкой пасте SLASTI — бикини занимает около 15 минут.
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-q">
-            <span>Можно совместить депиляцию и маникюр в один день?</span>
+            <span>Можно совместить депиляцию и маникюр?</span>
             <span class="faq-plus">+</span>
           </button>
           <div class="faq-a">
-            Да! Это один из самых частых запросов у жительниц VALO. Просто выберите нужные процедуры в прайсе выше или напишите нам — подберём удобные стыковочные окошки без ожидания.
+            Да, мы регулярно подбираем двойные стыковочные окошки, чтобы вы сделали всё за один визит без ожидания.
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-q">
-            <span>Как подготовиться к первому визиту на лазер −50%?</span>
+            <span>Как подготовиться к первому лазеру −50%?</span>
             <span class="faq-plus">+</span>
           </button>
           <div class="faq-a">
-            За 12–24 часа до процедуры сбрейте волосы бритвой (без воска и эпилятора). В день визита не наносите масла и плотные кремы на обрабатываемые зоны. Перед началом мастер бесплатно ответит на все вопросы.
+            За 12–24 часа до визита сбрейте волосы бритвой (без воска и эпилятора) и не наносите масла в день процедуры.
           </div>
         </div>
 
         <div class="faq-item">
           <button type="button" class="faq-q">
-            <span>Как не потеряться внутри апарт-комплекса VALO?</span>
+            <span>Как быстро найти вас внутри VALO?</span>
             <span class="faq-plus">+</span>
           </button>
           <div class="faq-a">
-            Ориентируйтесь на корпус VALO Soul / Business 7 (ул. Салова, 61), вход в секцию 7. Поднимитесь на 2 этаж — сразу справа за стеклянной дверью находится помещение 4050Н.
+            Корпус VALO Soul / Business 7 (ул. Салова, 61), вход в секцию 7. Поднимитесь на 2 этаж — справа за стеклянной дверью пом. 4050Н.
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= ЛОКАЦИЯ И АВТОРСКАЯ КАРТА БЕЗ РЕКЛАМЫ ================= -->
+  <!-- ================= ЛОКАЦИЯ И АВТОРСКАЯ КАРТА ================= -->
   <section class="section" id="contacts">
     <div class="container">
       <div class="section-top">
         <div>
           <span class="pill-label">Локация</span>
-          <h2>Как найти нас в <span>VALO</span> за 3 минуты</h2>
+          <h2>Как найти нас в <span>VALO</span></h2>
         </div>
         <p class="section-desc">
           Нажмите на любой шаг маршрута — точка сразу подсветится на схеме здания.
@@ -2549,7 +2781,6 @@
       </div>
 
       <div class="location-card">
-        <!-- Переоформленная чистая карточка контактов -->
         <div class="loc-info">
           <div>
             <div class="status-pill" id="studioStatus">
@@ -2559,9 +2790,9 @@
 
             <div class="loc-address-head">
               <h3>ул. Салова, 61 · VALO</h3>
-              <button type="button" class="copy-addr-btn" id="copyAddressBtn">Скопировать адрес</button>
+              <button type="button" class="copy-addr-btn" id="copyAddressBtn">Скопировать</button>
             </div>
-            <p class="loc-subaddr">Санкт-Петербург · м. Бухарестская (3 мин пешком) · секция 7, 2 этаж, пом. 4050Н</p>
+            <p class="loc-subaddr">м. Бухарестская (3 мин) · секция 7, 2 этаж, пом. 4050Н</p>
 
             <div class="route-steps" id="routeSteps">
               <button type="button" class="route-step active" data-step="1">
@@ -2575,7 +2806,7 @@
               <button type="button" class="route-step" data-step="2">
                 <span class="step-badge">2</span>
                 <div>
-                  <strong>Апарт-комплекс VALO, д. 61</strong>
+                  <strong>Комплекс VALO, д. 61</strong>
                   <span>Корпус VALO Soul / Business 7, вход в секцию 7</span>
                 </div>
               </button>
@@ -2584,7 +2815,7 @@
                 <span class="step-badge">3</span>
                 <div>
                   <strong>2 этаж · студия SLASTI (4050Н)</strong>
-                  <span>Сразу справа за стеклянной дверью — ждём с ароматным кофе</span>
+                  <span>Сразу справа за стеклянной дверью</span>
                 </div>
               </button>
             </div>
@@ -2593,16 +2824,16 @@
           <div>
             <div class="loc-meta-grid">
               <div>
-                <small>Телефон и мессенджеры</small>
+                <small>Телефон</small>
                 <a href="tel:+79110130811">+7 (911) 013-08-11</a>
               </div>
               <div>
-                <small>Ежедневно без выходных</small>
+                <small>Ежедневно</small>
                 <strong>10:00 – 22:00</strong>
               </div>
             </div>
 
-            <div class="loc-actions" style="margin-top: 18px;">
+            <div class="loc-actions">
               <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Онлайн-запись</a>
               <a href="https://t.me/slasti_sugaring" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Telegram</a>
               <a href="https://vk.ru/slasti.sugaring" target="_blank" rel="noopener" class="btn btn-outline btn-sm">ВКонтакте</a>
@@ -2610,7 +2841,6 @@
           </div>
         </div>
 
-        <!-- 100% авторская векторная схема-карта (ноль рекламы, ноль API-ключей) -->
         <div class="custom-map-wrap">
           <div class="map-top-bar">
             <div class="map-hint-pill" id="mapStepHint">
@@ -2624,137 +2854,120 @@
             </div>
           </div>
 
-          <svg class="svg-stage" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема прохода от метро Бухарестская до студии SLASTI в комплексе VALO на ул. Салова, 61">
-            <defs>
-              <linearGradient id="valoWall" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#ECE3F8" />
-                <stop offset="100%" stop-color="#DFD2F2" />
-              </linearGradient>
-              <linearGradient id="valoSoul" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#9A7EC4" />
-                <stop offset="100%" stop-color="#6D4C9E" />
-              </linearGradient>
-              <filter id="bShadow" x="-10%" y="-10%" width="125%" height="130%">
-                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3E2A5E" flood-opacity="0.11" />
-              </filter>
-              <filter id="pinShadow" x="-20%" y="-20%" width="140%" height="150%">
-                <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4A2E75" flood-opacity="0.28" />
-              </filter>
-            </defs>
+          <div class="svg-box">
+            <svg class="svg-stage" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема прохода от метро Бухарестская до студии SLASTI в VALO">
+              <defs>
+                <linearGradient id="valoWall" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ECE3F8" />
+                  <stop offset="100%" stop-color="#DFD2F2" />
+                </linearGradient>
+                <linearGradient id="valoSoul" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#9A7EC4" />
+                  <stop offset="100%" stop-color="#6D4C9E" />
+                </linearGradient>
+                <filter id="bShadow" x="-10%" y="-10%" width="125%" height="130%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3E2A5E" flood-opacity="0.11" />
+                </filter>
+                <filter id="pinShadow" x="-20%" y="-20%" width="140%" height="150%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4A2E75" flood-opacity="0.28" />
+                </filter>
+              </defs>
 
-            <g id="mapViewport">
-              <!-- Базовый квартал -->
-              <rect x="0" y="0" width="640" height="480" fill="#F4F0F9" />
+              <g id="mapViewport">
+                <rect x="0" y="0" width="640" height="460" fill="#F4F0F9" />
 
-              <!-- Мягкие зелёные зоны дворов -->
-              <rect x="242" y="102" width="124" height="62" rx="14" fill="#E6F1EA" />
-              <rect x="46" y="42" width="108" height="128" rx="18" fill="#EBE6F4" />
-              <circle cx="512" cy="120" r="46" fill="#E6F1EA" />
-              <circle cx="540" cy="368" r="56" fill="#E6F1EA" />
+                <!-- Зелёные дворы -->
+                <rect x="242" y="102" width="124" height="62" rx="14" fill="#E6F1EA" />
+                <rect x="46" y="42" width="108" height="128" rx="18" fill="#EBE6F4" />
+                <circle cx="512" cy="120" r="46" fill="#E6F1EA" />
+                <circle cx="540" cy="368" r="56" fill="#E6F1EA" />
 
-              <!-- Дороги: Бухарестская ул. (диагональ) и ул. Салова (поперёк) -->
-              <!-- Второстепенный проезд -->
-              <path d="M 380 0 L 420 268" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.7" />
+                <!-- Улицы -->
+                <path d="M 380 0 L 420 268" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.7" />
+                <path d="M -20 356 L 660 202" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" />
+                <path d="M -20 356 L 660 202" stroke="#E4DBF0" stroke-width="1.5" stroke-dasharray="10 10" />
+                <path d="M 148 -20 L 296 480" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" />
+                <path d="M 148 -20 L 296 480" stroke="#E4DBF0" stroke-width="1.5" stroke-dasharray="10 10" />
 
-              <!-- Улица Салова -->
-              <path d="M -20 356 L 660 202" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" />
-              <path d="M -20 356 L 660 202" stroke="#E4DBF0" stroke-width="1.5" stroke-dasharray="10 10" />
+                <!-- Переход -->
+                <g opacity="0.75">
+                  <line x1="258" y1="274" x2="274" y2="270" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
+                  <line x1="261" y1="284" x2="277" y2="280" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
+                  <line x1="264" y1="294" x2="280" y2="290" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
+                </g>
 
-              <!-- Бухарестская улица -->
-              <path d="M 148 -20 L 296 500" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" />
-              <path d="M 148 -20 L 296 500" stroke="#E4DBF0" stroke-width="1.5" stroke-dasharray="10 10" />
+                <!-- Подписи улиц -->
+                <text transform="translate(185, 138) rotate(74)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">БУХАРЕСТСКАЯ УЛ.</text>
+                <text transform="translate(465, 250) rotate(-13)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">УЛ. САЛОВА</text>
+                <text transform="translate(52, 342) rotate(-13)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">УЛ. САЛОВА</text>
 
-              <!-- Пешеходный переход на перекрёстке -->
-              <g opacity="0.75">
-                <line x1="258" y1="274" x2="274" y2="270" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
-                <line x1="261" y1="284" x2="277" y2="280" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
-                <line x1="264" y1="294" x2="280" y2="290" stroke="#B7A4D4" stroke-width="4" stroke-linecap="round" />
-              </g>
+                <!-- Квартальные дома -->
+                <rect x="44" y="218" width="96" height="68" rx="12" fill="#E9E2F2" />
+                <rect x="64" y="382" width="136" height="62" rx="12" fill="#E9E2F2" />
+                <rect x="488" y="274" width="118" height="68" rx="12" fill="#E9E2F2" />
 
-              <!-- Подписи улиц -->
-              <text transform="translate(185, 138) rotate(74)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">БУХАРЕСТСКАЯ УЛ.</text>
-              <text transform="translate(465, 250) rotate(-13)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">УЛ. САЛОВА</text>
-              <text transform="translate(52, 342) rotate(-13)" fill="#8B7DA0" font-family="Montserrat, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">УЛ. САЛОВА</text>
+                <!-- ТРК Континент -->
+                <g filter="url(#bShadow)">
+                  <path d="M 278 308 L 432 273 L 456 382 L 308 416 Z" fill="#FFFFFF" stroke="#DDD2EE" stroke-width="1.5" />
+                  <text x="366" y="366" text-anchor="middle" fill="#7D6F91" font-family="Montserrat, sans-serif" font-size="11" font-weight="700">ТРК «КОНТИНЕНТ»</text>
+                </g>
 
-              <!-- Фоновые квартальные здания -->
-              <rect x="44" y="218" width="96" height="68" rx="12" fill="#E9E2F2" />
-              <rect x="64" y="382" width="136" height="68" rx="12" fill="#E9E2F2" />
-              <rect x="488" y="274" width="118" height="68" rx="12" fill="#E9E2F2" />
+                <!-- Комплекс VALO -->
+                <g filter="url(#bShadow)">
+                  <path d="M 218 68 L 258 58 L 288 228 L 246 238 Z" fill="url(#valoWall)" stroke="#FFFFFF" stroke-width="2" />
+                  <path d="M 250 56 L 444 48 L 446 90 L 256 98 Z" fill="url(#valoWall)" stroke="#FFFFFF" stroke-width="2" />
+                  <path d="M 384 94 L 448 84 L 462 194 L 314 226 L 304 186 L 392 166 Z" fill="url(#valoSoul)" stroke="#FFFFFF" stroke-width="2.5" />
+                  <line x1="330" y1="201" x2="438" y2="177" stroke="rgba(255,255,255,0.28)" stroke-width="2" stroke-dasharray="6 6" />
+                  <text x="328" y="82" text-anchor="middle" fill="#6D4C9E" font-family="Montserrat, sans-serif" font-size="11" font-weight="700" letter-spacing="1">VALO HOTEL CITY</text>
+                  <text x="415" y="136" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="700">VALO SOUL</text>
+                  <text x="415" y="150" text-anchor="middle" fill="rgba(255,255,255,0.86)" font-family="Golos Text, sans-serif" font-size="9.5">Секция 7 · д. 61</text>
+                </g>
 
-              <!-- ТРК Континент + м. Бухарестская (юго-восточный угол перекрёстка) -->
-              <g filter="url(#bShadow)">
-                <path d="M 278 308 L 432 273 L 456 382 L 308 416 Z" fill="#FFFFFF" stroke="#DDD2EE" stroke-width="1.5" />
-                <text x="366" y="366" text-anchor="middle" fill="#7D6F91" font-family="Montserrat, sans-serif" font-size="11" font-weight="700">ТРК «КОНТИНЕНТ»</text>
-              </g>
+                <!-- Пешеходный маршрут -->
+                <path class="map-route-dash" d="M 308 320 L 266 284 L 296 248 L 356 232 L 356 196" fill="none" stroke="#6D4C9E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
 
-              <!-- КОМПЛЕКС ЗДАНИЙ VALO (ул. Салова, 61) -->
-              <g filter="url(#bShadow)">
-                <!-- Левое крыло VALO City / Mercure -->
-                <path d="M 218 68 L 258 58 L 288 228 L 246 238 Z" fill="url(#valoWall)" stroke="#FFFFFF" stroke-width="2" />
-                <!-- Верхний корпус VALO -->
-                <path d="M 250 56 L 444 48 L 446 90 L 256 98 Z" fill="url(#valoWall)" stroke="#FFFFFF" stroke-width="2" />
-                <!-- Правое крыло VALO Soul / Business 7 (ВЫДЕЛЕННЫЙ КОРПУС SLASTI!) -->
-                <path d="M 384 94 L 448 84 L 462 194 L 314 226 L 304 186 L 392 166 Z" fill="url(#valoSoul)" stroke="#FFFFFF" stroke-width="2.5" />
-                <!-- Архитектурная сетка окон корпуса -->
-                <line x1="330" y1="201" x2="438" y2="177" stroke="rgba(255,255,255,0.28)" stroke-width="2" stroke-dasharray="6 6" />
-                <text x="328" y="82" text-anchor="middle" fill="#6D4C9E" font-family="Montserrat, sans-serif" font-size="11" font-weight="700" letter-spacing="1">VALO HOTEL CITY</text>
-                <text x="415" y="136" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="700">VALO SOUL</text>
-                <text x="415" y="150" text-anchor="middle" fill="rgba(255,255,255,0.86)" font-family="Golos Text, sans-serif" font-size="9.5">Секция 7 · д. 61</text>
-              </g>
+                <g transform="translate(230, 224)">
+                  <rect x="0" y="0" width="90" height="24" rx="12" fill="#FFFFFF" stroke="#D8C8EE" stroke-width="1.2" />
+                  <text x="45" y="15.5" text-anchor="middle" fill="#6D4C9E" font-family="Golos Text, sans-serif" font-size="11" font-weight="700">~3 мин · 240 м</text>
+                </g>
 
-              <!-- АНИМИРОВАННЫЙ ПЕШЕХОДНЫЙ МАРШРУТ ОТ МЕТРО ДО SLASTI -->
-              <path
-                class="map-route-dash"
-                d="M 308 320 L 266 284 L 296 248 L 356 232 L 356 196"
-                fill="none"
-                stroke="#6D4C9E"
-                stroke-width="3.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
+                <!-- Подсветка шагов -->
+                <circle id="mapPin1" class="map-step-ring active" cx="308" cy="320" r="24" fill="rgba(122, 62, 157, 0.16)" stroke="#7A3E9D" stroke-width="2" />
+                <circle id="mapPin2" class="map-step-ring" cx="356" cy="232" r="20" fill="rgba(109, 76, 158, 0.18)" stroke="#6D4C9E" stroke-width="2" />
+                <circle id="mapPin3" class="map-step-ring" cx="356" cy="186" r="28" fill="rgba(240, 196, 213, 0.32)" stroke="#6D4C9E" stroke-width="2" />
 
-              <!-- Плашка времени пешком на маршруте -->
-              <g transform="translate(230, 224)">
-                <rect x="0" y="0" width="90" height="24" rx="12" fill="#FFFFFF" stroke="#D8C8EE" stroke-width="1.2" />
-                <text x="45" y="15.5" text-anchor="middle" fill="#6D4C9E" font-family="Golos Text, sans-serif" font-size="11" font-weight="700">~3 мин · 240 м</text>
-              </g>
+                <!-- Метро Бухарестская -->
+                <g transform="translate(308, 320)" filter="url(#pinShadow)">
+                  <rect x="-66" y="-16" width="132" height="32" rx="16" fill="#FFFFFF" stroke="#7A3E9D" stroke-width="2" />
+                  <circle cx="-48" cy="0" r="11" fill="#7A3E9D" />
+                  <text x="-48" y="4" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="11" font-weight="700">М</text>
+                  <text x="10" y="4" text-anchor="middle" fill="#1E1729" font-family="Golos Text, sans-serif" font-size="12" font-weight="700">Бухарестская</text>
+                </g>
 
-              <!-- Подсветка шагов маршрута (1, 2, 3) -->
-              <circle id="mapPin1" class="map-step-ring active" cx="308" cy="320" r="24" fill="rgba(122, 62, 157, 0.16)" stroke="#7A3E9D" stroke-width="2" />
-              <circle id="mapPin2" class="map-step-ring" cx="356" cy="232" r="20" fill="rgba(109, 76, 158, 0.18)" stroke="#6D4C9E" stroke-width="2" />
-              <circle id="mapPin3" class="map-step-ring" cx="356" cy="186" r="28" fill="rgba(240, 196, 213, 0.32)" stroke="#6D4C9E" stroke-width="2" />
+                <!-- Вход секция 7 -->
+                <g transform="translate(356, 232)">
+                  <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#6D4C9E" stroke-width="3" />
+                </g>
 
-              <!-- Маркер ШАГ 1: м. Бухарестская -->
-              <g transform="translate(308, 320)" filter="url(#pinShadow)">
-                <rect x="-66" y="-16" width="132" height="32" rx="16" fill="#FFFFFF" stroke="#7A3E9D" stroke-width="2" />
-                <circle cx="-48" cy="0" r="11" fill="#7A3E9D" />
-                <text x="-48" y="4" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="11" font-weight="700">М</text>
-                <text x="10" y="4" text-anchor="middle" fill="#1E1729" font-family="Golos Text, sans-serif" font-size="12" font-weight="700">Бухарестская</text>
-              </g>
-
-              <!-- Маркер ШАГ 2: Вход в секцию 7 -->
-              <g transform="translate(356, 232)">
-                <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#6D4C9E" stroke-width="3" />
-              </g>
-
-              <!-- ГЛАВНЫЙ ПУЛЬСИРУЮЩИЙ МАРКЕР ШАГ 3: SLASTI -->
-              <circle class="map-pulse" cx="356" cy="186" r="12" fill="#6D4C9E" />
-              <g transform="translate(356, 186)" filter="url(#pinShadow)">
-                <circle cx="0" cy="0" r="8" fill="#6D4C9E" stroke="#FFFFFF" stroke-width="3" />
-                <g transform="translate(0, -44)">
-                  <rect x="-82" y="-16" width="164" height="38" rx="19" fill="#1E1729" stroke="#FFFFFF" stroke-width="2" />
-                  <polygon points="-6,22 6,22 0,29" fill="#1E1729" />
-                  <text x="0" y="0" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">SLASTI · VALO</text>
-                  <text x="0" y="13" text-anchor="middle" fill="#F0C4D5" font-family="Golos Text, sans-serif" font-size="10" font-weight="600">2 этаж · пом. 4050Н</text>
+                <!-- Главный пин SLASTI -->
+                <circle class="map-pulse" cx="356" cy="186" r="12" fill="#6D4C9E" />
+                <g transform="translate(356, 186)" filter="url(#pinShadow)">
+                  <circle cx="0" cy="0" r="8" fill="#6D4C9E" stroke="#FFFFFF" stroke-width="3" />
+                  <g transform="translate(0, -44)">
+                    <rect x="-82" y="-16" width="164" height="38" rx="19" fill="#1E1729" stroke="#FFFFFF" stroke-width="2" />
+                    <polygon points="-6,22 6,22 0,29" fill="#1E1729" />
+                    <text x="0" y="0" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">SLASTI · VALO</text>
+                    <text x="0" y="13" text-anchor="middle" fill="#F0C4D5" font-family="Golos Text, sans-serif" font-size="10" font-weight="600">2 этаж · пом. 4050Н</text>
+                  </g>
                 </g>
               </g>
-            </g>
-          </svg>
+            </svg>
+          </div>
 
           <div class="map-bottom-bar">
             <div>
-              <strong>Построить маршрут в навигаторе</strong>
-              <span>ул. Салова, 61 · парковка у комплекса VALO</span>
+              <strong>Открыть в навигаторе</strong>
+              <span>ул. Салова, 61 · парковка у VALO</span>
             </div>
             <div class="map-ext-links">
               <a href="https://yandex.ru/maps/org/slasti/179357476982/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Яндекс Карты</a>
@@ -2770,47 +2983,46 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
-        <div style="display: flex; align-items: center; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
           <div class="footer-logo">
             <img src="img/8f6b3879-487f-4368-8c7e-ec299dbf18cf.png" alt="SLASTI" />
           </div>
           <div>
-            <strong style="color:#FFFFFF; display:block; font-family: var(--font-head);">SLASTI</strong>
-            <span style="font-size: 12.5px;">Студия бережной депиляции и маникюра · VALO</span>
+            <strong style="color:#FFFFFF; display:block; font-family: var(--font-head); font-size: 14px;">SLASTI</strong>
+            <span style="font-size: 12px;">Студия депиляции и маникюра · VALO</span>
           </div>
         </div>
 
         <div class="footer-nav">
           <a href="#offers">Акции</a>
-          <a href="#prices">Услуги и цены</a>
+          <a href="#prices">Прайс</a>
           <a href="#about">О студии</a>
-          <a href="#atmosphere">Атмосфера</a>
           <a href="#contacts">Контакты</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 SLASTI · Санкт-Петербург, ул. Салова, 61, VALO, пом. 4050Н</span>
+        <span>© 2026 SLASTI · СПб, ул. Салова, 61, VALO, пом. 4050Н</span>
         <span>Ежедневно 10:00 – 22:00 · +7 (911) 013-08-11</span>
       </div>
     </div>
   </footer>
 
-  <!-- ================= ПЛАВАЮЩИЙ КАЛЬКУЛЯТОР ВИЗИТА ================= -->
+  <!-- ================= КОМПАКТНЫЙ КАЛЬКУЛЯТОР ВИЗИТА ================= -->
   <div class="calc-bar" id="calcBar">
     <div class="calc-text" id="calcText">Выбрано: <strong>0</strong></div>
     <div class="calc-actions">
-      <button type="button" class="calc-reset" id="resetCalcBtn">Сбросить</button>
+      <button type="button" class="calc-reset" id="resetCalcBtn" aria-label="Сбросить выбор">×</button>
       <button type="button" class="btn btn-primary btn-sm" id="openCalcBookingBtn">Записаться</button>
     </div>
   </div>
 
-  <!-- ================= МОДАЛЬНОЕ ОКНО ЗАПИСИ ================= -->
+  <!-- ================= МОДАЛКА ЗАПИСИ ================= -->
   <div class="modal-bg" id="bookingModal">
     <div class="modal-card">
       <button type="button" class="modal-x" data-close-modal="bookingModal" aria-label="Закрыть">×</button>
       <h3>Запись в SLASTI</h3>
-      <p>Оставьте контакты — администратор подберёт удобное окошко в VALO, или перейдите сразу в онлайн-расписание.</p>
+      <p>Оставьте контакты — подберём удобное окошко в VALO, или перейдите сразу в онлайн-расписание.</p>
 
       <div class="modal-summary" id="modalSummary" style="display:none;"></div>
 
@@ -2823,18 +3035,18 @@
           <label for="bPhone">Телефон или Telegram</label>
           <input type="tel" id="bPhone" placeholder="+7 (999) 000-00-00" required />
         </div>
-        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 16px;">
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
           <button type="submit" class="btn btn-primary" style="width:100%;">Жду подбора времени</button>
           <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-soft" style="width:100%;">
-            Открыть онлайн-запись SONLINE →
+            Онлайн-запись SONLINE →
           </a>
         </div>
       </form>
 
-      <div id="bookingDone" style="display:none; text-align:center; padding: 14px 0;">
-        <div style="font-size: 34px; color: var(--accent); margin-bottom: 8px;">✦</div>
-        <h4 style="font-size: 18px; margin-bottom: 6px;">Заявка отправлена</h4>
-        <p style="margin-bottom: 18px;">Администратор SLASTI свяжется с вами в ближайшее время.</p>
+      <div id="bookingDone" style="display:none; text-align:center; padding: 12px 0;">
+        <div style="font-size: 32px; color: var(--accent); margin-bottom: 6px;">✦</div>
+        <h4 style="font-size: 17px; margin-bottom: 6px;">Заявка отправлена</h4>
+        <p style="margin-bottom: 16px;">Администратор SLASTI свяжется с вами в ближайшее время.</p>
         <a href="https://widget.sonline.su/ru/services/?placeid=999960494" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Перейти в SONLINE</a>
       </div>
     </div>
@@ -2845,18 +3057,17 @@
     <img src="" alt="Фото студии SLASTI" class="lightbox-photo" id="lightboxImg" />
   </div>
 
-  <!-- Тост-уведомление -->
   <div class="toast" id="toastMsg">Адрес скопирован</div>
 
   <script>
     (function () {
       'use strict';
 
-      // ===== 1. ПОЛНАЯ БАЗА УСЛУГ SLASTI =====
+      // ===== 1. БАЗА УСЛУГ SLASTI =====
       const CATALOG = {
         laser: [
           {
-            group: 'Акция −50% на первый визит (диодный лазер Magic)',
+            group: 'Лазер Magic — скидка −50% на 1-й визит',
             items: [
               { id: 'l1', name: 'Бикини тотальное', price: 1350, old: 2700, mins: 30, note: 'Диодный лазер Magic · −50%' },
               { id: 'l2', name: 'Подмышечные впадины', price: 650, old: 1300, mins: 15, note: 'Диодный лазер Magic · −50%' },
@@ -2881,14 +3092,14 @@
         ],
         depil: [
           {
-            group: 'Женская депиляция (шугаринг / воск) и комплексы',
+            group: 'Женская депиляция (шугаринг / воск)',
             items: [
-              { id: 'dw1', name: 'Шугаринг бикини за 15 мин (акция)', price: 1800, mins: 15, note: 'Бережная техника · паста SLASTI' },
+              { id: 'dw1', name: 'Шугаринг бикини за 15 мин (акция)', price: 1800, mins: 15, note: 'Паста SLASTI' },
               { id: 'dw2', name: 'Комплекс №1: Бикини + подмышки', price: 1900, mins: 30, note: 'Выгодный комплекс' },
               { id: 'dw3', name: 'Комплекс №2: Голени + бикини', price: 2400, mins: 45, note: 'Выгодный комплекс' },
-              { id: 'dw4', name: 'Комплекс №3: Голени + бикини + подмышки', price: 2700, mins: 50, note: 'Хит среди постоянных клиенток' },
+              { id: 'dw4', name: 'Комплекс №3: Голени + бикини + подмышки', price: 2700, mins: 50, note: 'Популярный выбор' },
               { id: 'dw5', name: 'Бикини классика', price: 1000, mins: 20, note: 'Шугаринг или воск' },
-              { id: 'dw6', name: 'Комплекс №7: Ноги + бикини + подмышки + руки', price: 4800, mins: 90, note: 'Максимальная гладкость' }
+              { id: 'dw6', name: 'Комплекс №7: Ноги + бикини + подмышки + руки', price: 4800, mins: 90, note: 'Максимальный комплекс' }
             ]
           },
           {
@@ -2906,36 +3117,36 @@
           {
             group: 'Маникюр, педикюр и наращивание',
             items: [
-              { id: 'n1', name: 'Комбо: Маникюр + педикюр с покрытием', price: 5300, old: 5700, mins: 150, note: 'Выгода 400 ₽ · снятие SLASTI + выравнивание' },
+              { id: 'n1', name: 'Комбо: Маникюр + педикюр с покрытием', price: 5300, old: 5700, mins: 150, note: 'Выгода 400 ₽' },
               { id: 'n2', name: 'Идеальный маникюр «Всё включено»', price: 2700, mins: 90, note: 'Акция · топ-мастера' },
-              { id: 'n3', name: 'Маникюр + укрепление гелем/пудрой + покрытие', price: 2800, mins: 90, note: 'Наше снятие (чужое +200 ₽)' },
+              { id: 'n3', name: 'Маникюр + укрепление + покрытие', price: 2800, mins: 90, note: 'Наше снятие (чужое +200 ₽)' },
               { id: 'n4', name: 'Педикюр: пальцы и стопы + покрытие', price: 3200, mins: 90, note: 'Аппаратная обработка' },
-              { id: 'n5', name: 'Маникюр без покрытия + наше снятие', price: 1800, mins: 45, note: 'Чужое снятие +200 ₽' },
-              { id: 'n6', name: 'Маникюр + коррекция архитектуры + покрытие', price: 3300, mins: 105, note: 'Идеальная геометрия ногтя' },
+              { id: 'n5', name: 'Маникюр без покрытия + снятие', price: 1800, mins: 45, note: 'Чужое снятие +200 ₽' },
+              { id: 'n6', name: 'Маникюр + коррекция архитектуры', price: 3300, mins: 105, note: 'С покрытием' },
               { id: 'n7', name: 'Педикюр: пальцы и стопы без покрытия', price: 2300, mins: 60, note: 'Аппаратная обработка' },
-              { id: 'n8', name: 'Наращивание ногтей (до 3 делений)', price: 4200, mins: 120, note: '4–6 делений — 4 800 ₽ · >6 — 5 600 ₽' }
+              { id: 'n8', name: 'Наращивание ногтей (до 3 делений)', price: 4200, mins: 120, note: '4–6 дел. — 4 800 ₽ · >6 — 5 600 ₽' }
             ]
           }
         ],
         brows: [
           {
-            group: 'Брови и перманентный макияж (мастер София)',
+            group: 'Брови и перманент (мастер София)',
             items: [
-              { id: 'b1', name: 'Перманент бровей или губ (первый визит)', price: 4500, old: 5000, mins: 120, note: 'Скидка 500 ₽ для новых гостей' },
-              { id: 'b2', name: 'Ламинирование бровей', price: 2900, mins: 60, note: 'Укладка и естественный объём' },
+              { id: 'b1', name: 'Перманент бровей или губ (1-й визит)', price: 4500, old: 5000, mins: 120, note: 'Скидка 500 ₽' },
+              { id: 'b2', name: 'Ламинирование бровей', price: 2900, mins: 60, note: 'Укладка и объём' },
               { id: 'b3', name: 'Дуэт «Идеальные брови»', price: 2900, mins: 45, note: 'Коррекция + окрашивание' },
-              { id: 'b4', name: 'Коррекция межреснички', price: 4500, mins: 90, note: 'Выразительный взгляд' }
+              { id: 'b4', name: 'Коррекция межреснички', price: 4500, mins: 90, note: 'Перманент' }
             ]
           }
         ],
         body: [
           {
-            group: 'Аппаратная косметология (RF-лифтинг, липолиз, кавитация)',
+            group: 'Аппаратная косметология',
             items: [
               { id: 'c1', name: 'RF-лифтинг лица', price: 3000, mins: 45, note: 'Тонус и свежесть кожи' },
               { id: 'c2', name: 'RF-лифтинг лица + декольте', price: 3500, mins: 60, note: 'Комплексный уход' },
-              { id: 'c3', name: 'RF-лифтинг + вакуумный массаж живота / ягодиц', price: 1900, mins: 30, note: '45 мин — 2 500 ₽' },
-              { id: 'c4', name: 'Кавитация', price: 3000, mins: 20, note: 'Коррекция контуров тела' },
+              { id: 'c3', name: 'RF-лифтинг + вакуум живота / ягодиц', price: 1900, mins: 30, note: '45 мин — 2 500 ₽' },
+              { id: 'c4', name: 'Кавитация', price: 3000, mins: 20, note: 'Коррекция контуров' },
               { id: 'c5', name: 'Лазерный липолиз + вакуумный массаж', price: 3500, mins: 60, note: 'Антицеллюлитный комплекс' }
             ]
           },
@@ -2945,14 +3156,13 @@
               { id: 'm1', name: 'Классический массаж тела (60 мин)', price: 3000, mins: 60, note: 'Снятие напряжения' },
               { id: 'm2', name: 'Классический массаж тела (90 мин)', price: 3500, mins: 90, note: 'Глубокая проработка' },
               { id: 'm3', name: 'Массаж ног и ягодиц', price: 2300, mins: 45, note: 'Лёгкость и тонус' },
-              { id: 'm4', name: 'Массаж стоп / рук', price: 1500, mins: 25, note: 'Стопы 20 мин или руки 30 мин' },
-              { id: 'm5', name: 'Массаж головы', price: 500, mins: 15, note: 'Отличное дополнение к визиту' }
+              { id: 'm4', name: 'Массаж стоп / рук', price: 1500, mins: 25, note: '20–30 минут' },
+              { id: 'm5', name: 'Массаж головы', price: 500, mins: 15, note: 'К любой процедуре' }
             ]
           }
         ]
       };
 
-      const PREVIEW_LIMIT = 4;
       const allItems = Object.values(CATALOG).reduce((acc, groups) => {
         groups.forEach(g => acc.push(...g.items));
         return acc;
@@ -2972,10 +3182,14 @@
 
       const fmtPrice = n => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
 
+      function getPreviewLimit() {
+        return window.innerWidth <= 768 ? 3 : 4;
+      }
+
       function pluralServices(n) {
         const mod10 = n % 10;
         const mod100 = n % 100;
-        if (mod10 === 1 && mod100 !== 11) return 'услуга';
+        if (mod10 === 1 && mod100 !== 11) return 'услугу';
         if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'услуги';
         return 'услуг';
       }
@@ -2999,7 +3213,7 @@
                 <strong>${fmtPrice(item.price)}</strong>
                 ${item.old ? `<s>${fmtPrice(item.old)}</s>` : ''}
               </div>
-              <button type="button" class="plus-btn" data-service-id="${item.id}" aria-label="${isSel ? 'Убрать из расчёта' : 'Добавить в расчёт'}">
+              <button type="button" class="plus-btn" data-service-id="${item.id}" aria-label="${isSel ? 'Убрать' : 'Добавить'}">
                 ${isSel ? '✓' : '+'}
               </button>
             </div>
@@ -3011,26 +3225,25 @@
         const q = searchQuery.trim().toLowerCase();
         clearSearchBtn.classList.toggle('show', q.length > 0);
 
-        // Режим поиска — показываем сразу все совпадения без скрытия
         if (q) {
           const matched = allItems.filter(item =>
             item.name.toLowerCase().includes(q) || item.note.toLowerCase().includes(q)
           );
           if (!matched.length) {
-            priceContainer.innerHTML = `<p style="padding: 20px 0; color: var(--ink-muted); font-size: 14.5px;">По запросу «${escapeHtml(searchQuery)}» ничего не найдено — попробуйте другое слово или откройте полный прайс в SONLINE.</p>`;
+            priceContainer.innerHTML = `<p style="padding: 16px 0; color: var(--ink-muted); font-size: 13.5px;">По запросу «${escapeHtml(searchQuery)}» ничего не найдено.</p>`;
             return;
           }
           priceContainer.innerHTML = `
-            <div class="price-group-title">Найдено по запросу: ${matched.length}</div>
+            <div class="price-group-title">Найдено: ${matched.length}</div>
             <div class="price-grid">${matched.map(itemCardHTML).join('')}</div>
           `;
           return;
         }
 
-        // Обычный режим категории (свёрнут до 4 позиций, пока не нажата кнопка «Развернуть»)
+        const limit = getPreviewLimit();
         const groups = CATALOG[activeTab] || [];
         const totalInTab = groups.reduce((sum, g) => sum + g.items.length, 0);
-        let remaining = isExpanded ? Infinity : PREVIEW_LIMIT;
+        let remaining = isExpanded ? Infinity : limit;
         let shownCount = 0;
         let html = '';
 
@@ -3041,21 +3254,19 @@
           shownCount += visibleItems.length;
 
           html += `
-            <div class="price-group-title">
-              <span>${group.group}</span>
-            </div>
+            <div class="price-group-title">${group.group}</div>
             <div class="price-grid">${visibleItems.map(itemCardHTML).join('')}</div>
           `;
         });
 
         const hiddenCount = totalInTab - shownCount;
-        if (totalInTab > PREVIEW_LIMIT) {
+        if (totalInTab > limit) {
           html += `
             <div class="expand-wrap">
               <button type="button" class="expand-btn" id="toggleExpandBtn">
                 ${isExpanded
-                  ? 'Свернуть прайс ↑'
-                  : `Развернуть весь прайс категории (+${hiddenCount} ${pluralServices(hiddenCount)}) ↓`}
+                  ? 'Свернуть список ↑'
+                  : `Показать ещё ${hiddenCount} ${pluralServices(hiddenCount)} ↓`}
               </button>
             </div>
           `;
@@ -3072,11 +3283,10 @@
         }
         const sum = chosen.reduce((a, b) => a + b.price, 0);
         const mins = chosen.reduce((a, b) => a + b.mins, 0);
-        calcText.innerHTML = `Выбрано: <strong>${chosen.length}</strong> · Итого: <strong>${fmtPrice(sum)}</strong> <span style="opacity:0.75">(~${mins} мин)</span>`;
+        calcText.innerHTML = `Выбрано: <strong>${chosen.length}</strong> · <strong>${fmtPrice(sum)}</strong> <span class="calc-mins" style="opacity:0.75">(~${mins} мин)</span>`;
         calcBar.classList.add('visible');
       }
 
-      // Надёжное переключение вкладок через делегирование
       priceTabs.addEventListener('click', (e) => {
         const btn = e.target.closest('.tab-btn');
         if (!btn) return;
@@ -3092,7 +3302,6 @@
         renderPrices();
       });
 
-      // Поиск по услугам + кнопка очистки
       priceSearch.addEventListener('input', (e) => {
         searchQuery = e.target.value;
         renderPrices();
@@ -3105,10 +3314,8 @@
         priceSearch.focus();
       });
 
-      // Клик по "+" услуги и кнопке "Развернуть / Свернуть"
       priceContainer.addEventListener('click', (e) => {
-        const expandBtn = e.target.closest('#toggleExpandBtn');
-        if (expandBtn) {
+        if (e.target.closest('#toggleExpandBtn')) {
           isExpanded = !isExpanded;
           renderPrices();
           if (!isExpanded) {
@@ -3137,6 +3344,15 @@
         openBookingModal('Подбор окошка под выбранные процедуры');
       });
 
+      let lastIsMobile = window.innerWidth <= 768;
+      window.addEventListener('resize', () => {
+        const nowMobile = window.innerWidth <= 768;
+        if (nowMobile !== lastIsMobile) {
+          lastIsMobile = nowMobile;
+          renderPrices();
+        }
+      });
+
       renderPrices();
 
       // ===== 2. ИНТЕРАКТИВНАЯ АВТОРСКАЯ КАРТА VALO =====
@@ -3146,7 +3362,7 @@
       const stepHints = {
         '1': 'Шаг 1: 240 м пешком от м. Бухарестская',
         '2': 'Шаг 2: Вход в секцию 7 корпуса VALO Soul',
-        '3': 'Шаг 3: 2 этаж, справа за стеклянной дверью, пом. 4050Н'
+        '3': 'Шаг 3: 2 этаж, справа за стеклянной дверью, 4050Н'
       };
       let mapScale = 1;
 
@@ -3164,11 +3380,6 @@
       }
 
       routeSteps.addEventListener('click', (e) => {
-        const step = e.target.closest('.route-step');
-        if (step) setActiveRouteStep(step.dataset.step);
-      });
-
-      routeSteps.addEventListener('mouseover', (e) => {
         const step = e.target.closest('.route-step');
         if (step) setActiveRouteStep(step.dataset.step);
       });
@@ -3192,19 +3403,17 @@
         applyMapZoom();
       });
 
-      // ===== 3. ЖИВОЙ СТАТУС РАБОТЫ (СПБ, UTC+3) И КОПИРОВАНИЕ АДРЕСА =====
+      // ===== 3. СТАТУС РАБОТЫ (СПБ) И КОПИРОВАНИЕ АДРЕСА =====
       (function updateStudioStatus() {
         const el = document.getElementById('studioStatus');
         if (!el) return;
-        const now = new Date();
-        const utcHours = now.getUTCHours();
-        const spbHour = (utcHours + 3) % 24;
+        const spbHour = (new Date().getUTCHours() + 3) % 24;
         const isOpen = spbHour >= 10 && spbHour < 22;
 
         el.classList.toggle('closed', !isOpen);
         el.innerHTML = isOpen
           ? '<span class="status-dot"></span><span>Открыто сегодня до 22:00</span>'
-          : '<span class="status-dot"></span><span>Сейчас закрыто · откроемся в 10:00</span>';
+          : '<span class="status-dot"></span><span>Закрыто · откроемся в 10:00</span>';
       })();
 
       const toastEl = document.getElementById('toastMsg');
@@ -3214,14 +3423,14 @@
         toastEl.textContent = text;
         toastEl.classList.add('show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
       }
 
       document.getElementById('copyAddressBtn').addEventListener('click', () => {
         const fullAddr = 'Санкт-Петербург, ул. Салова, 61, VALO, секция 7, 2 этаж, пом. 4050Н';
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(fullAddr)
-            .then(() => showToast('Адрес скопирован в буфер'))
+            .then(() => showToast('Адрес скопирован'))
             .catch(() => showToast(fullAddr));
         } else {
           const ta = document.createElement('textarea');
@@ -3230,11 +3439,11 @@
           ta.select();
           document.execCommand('copy');
           document.body.removeChild(ta);
-          showToast('Адрес скопирован в буфер');
+          showToast('Адрес скопирован');
         }
       });
 
-      // ===== 4. FAQ АККОРДЕОН =====
+      // ===== 4. FAQ, МЕНЮ, ГАЛЕРЕЯ, МОДАЛКИ =====
       document.getElementById('faqList').addEventListener('click', (e) => {
         const btn = e.target.closest('.faq-q');
         if (!btn) return;
@@ -3244,14 +3453,9 @@
         if (!wasOpen) item.classList.add('open');
       });
 
-      // ===== 5. ГАЛЕРЕЯ, МОБИЛЬНОЕ МЕНЮ И МОДАЛКИ =====
       const burgerBtn = document.getElementById('burgerBtn');
       const mobileDrawer = document.getElementById('mobileDrawer');
-
-      burgerBtn.addEventListener('click', () => {
-        mobileDrawer.classList.toggle('open');
-      });
-
+      burgerBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
       mobileDrawer.addEventListener('click', (e) => {
         if (e.target.closest('a')) mobileDrawer.classList.remove('open');
       });
