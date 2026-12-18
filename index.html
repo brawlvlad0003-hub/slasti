@@ -2294,6 +2294,136 @@
         font-size: 12.5px;
       }
     }
+/* === ФИКС ПРИЛИПАНИЯ К ПРАВОМУ КРАЮ НА ТЕЛЕФОНЕ === */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Запрещаем любым Grid-колонкам растягиваться шире экрана */
+.hero-wrap > *,
+.about-grid > *,
+.location-card > *,
+.price-grid > *,
+.hero-metrics > *,
+.values-grid > *,
+.ratings-bar > *,
+.loc-meta-grid > *,
+.loc-info,
+.custom-map-wrap {
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .hero-wrap,
+  .about-grid,
+  .location-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .header-row,
+  .header-right {
+    gap: 8px;
+  }
+
+  .hero-metrics,
+  .ratings-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Исправляем ширину горизонтальных лент и вкладок */
+  .tabs-scroll,
+  .offers-grid,
+  .gallery-grid,
+  .reviews-grid {
+    width: calc(100% + 32px);
+    max-width: none;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    scroll-padding-left: 16px;
+    scroll-padding-right: 16px;
+  }
+
+  /* Карточки акций: разрешаем перенос кнопки на узких экранах */
+  .offer-bottom {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* Блоки сертификатов и обучения: кнопка вниз на всю ширину */
+  .extra-tile {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .extra-tile .btn {
+    width: 100%;
+  }
+
+  /* Прайс: длинные названия переносятся, не толкая цену к краю */
+  .price-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .price-item {
+    gap: 10px;
+  }
+  .price-item h4,
+  .price-item small {
+    overflow-wrap: anywhere;
+  }
+
+  /* Карта: подсказка переносится и не выдавливает кнопки зума вправо */
+  .map-top-bar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .map-hint-pill {
+    flex: 1 1 180px;
+    min-width: 0;
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  /* Контакты и кнопки навигаторов: не выходят за пределы карточки */
+  .loc-meta-grid,
+  .loc-actions {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .loc-meta-grid a,
+  .loc-meta-grid strong {
+    font-size: 13px;
+    word-break: break-word;
+  }
+  .loc-actions .btn,
+  .map-ext-links .btn {
+    min-width: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* Нижний калькулятор: ровные отступы по 12px с обеих сторон */
+  .calc-bar {
+    width: calc(100% - 24px);
+    max-width: calc(100vw - 24px);
+  }
+}
   </style>
 </head>
 <body>
